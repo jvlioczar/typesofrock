@@ -203,7 +203,7 @@ class Page:
 <script src="https://biblioverse.org/superbar.js" defer></script>
 </head>
 <body>
-<nav id="bvbar" class="bvbar" data-current="typesofrock" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:44px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:44px;padding:0 14px;font-weight:700;text-decoration:none">BiblioVerse</a></nav>
+<nav id="bvbar" class="bvbar" data-current="typesofrock" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none">BiblioVerse</a></nav>
 <header class="top"><a class="skip" href="#main">{e(t['skip'])}</a><div class="wrap">
 <a class="logo" href="{self.href(depth, p['home'])}">{LOGO}{e(t['site'])}</a>
 <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="{e(t['menu'])}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
