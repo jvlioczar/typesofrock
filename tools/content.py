@@ -90,10 +90,10 @@ PROMO = """<aside class="promo" id="promo" aria-label="Anúncio: aulas de músic
 
 
 PRIVACY = dict(
-    pt=dict(h="Política de privacidade", lead="Em resumo: o Tipos de Rock não coleta nada sobre você.", contact="Dúvidas? Fale com o BiblioVerse no", updated="Atualizada em 31 de outubro de 2026.", items=[
+    pt=dict(h="Política de privacidade", lead="Em resumo: o Tipos de Rock não coleta nada sobre você.", contact="Dúvidas? Fale com a BiblioVerse no", updated="Atualizada em 31 de outubro de 2026.", items=[
         ("O que não fazemos", "O site não tem cadastro, formulários, cookies próprios, ferramentas de análise nem rastreamento de anúncios. Não pedimos nem guardamos dados pessoais."),
         ("O que fica no seu aparelho", "O navegador guarda uma única marcação, para o anúncio de aulas aparecer só no primeiro acesso. Ela não contém dados pessoais, não é enviada a ninguém e some quando você limpa os dados do navegador. Os esboços sonoros e as contas do Laboratório são feitos no seu próprio navegador, sem enviar nada."),
-        ("Serviços envolvidos", "Para carregar as páginas, o navegador se conecta ao GitHub Pages (hospedagem), ao Google Fonts (fontes) e ao biblioverse.org (barra do BiblioVerse no topo). Esses serviços recebem os dados técnicos comuns de qualquer visita, como o endereço IP, e seguem as próprias políticas de privacidade."),
+        ("Serviços envolvidos", "Para carregar as páginas, o navegador se conecta ao GitHub Pages (hospedagem), ao Google Fonts (fontes) e ao biblioverse.org (barra da BiblioVerse no topo). Esses serviços recebem os dados técnicos comuns de qualquer visita, como o endereço IP, e seguem as próprias políticas de privacidade."),
         ("Links externos e anúncio", "Os links de artistas e músicas abrem uma busca no YouTube. O anúncio leva ao WhatsApp, ao e-mail ou ao site de Luciano Carlos Cunha, e o site não fica sabendo se você clicou. O que você enviar por esses canais é tratado por quem os opera, conforme as regras deles."),
         ("Seus direitos", "Como não mantemos dados pessoais, não há registro seu para consultar, corrigir ou apagar aqui. Quem está no Brasil tem os direitos previstos na LGPD e pode exercê-los diretamente junto aos serviços citados acima."),
     ]),
@@ -163,7 +163,7 @@ UI = {
         bandsDesc="As {n} maiores bandas de rock de todos os tempos: Titãs, Deuses, Lendas e outros grandes nomes, com tabela por importância e popularidade.",
         bandSearch="Buscar banda", sortHint="Clique nos títulos para ordenar a tabela", band="Banda", imp="Importância", pop="Popularidade", avg="Média",
         aboutH="Sobre", aboutDesc="Como o Tipos de Rock foi feito: critérios da genealogia, das listas e do genoma sonoro.",
-        about=[("O projeto", "Tipos de Rock é um mapa do gênero e de todas as suas ramificações, escrito com a teoria da evolução como lente. É um projeto especial do BiblioVerse."),
+        about=[("O projeto", "Tipos de Rock é um mapa do gênero e de todas as suas ramificações, escrito com a teoria da evolução como lente. É um projeto especial da BiblioVerse."),
                ("A genealogia", "Pais e filhos indicam influência direta e são escolhas editoriais baseadas na história mais aceita de cada gênero. A linha cheia marca o principal ancestral e as tracejadas mostram os outros. As datas apontam a primeira formação reconhecível do gênero e são aproximadas."),
                ("O genoma sonoro", "Os oito traços vão de 0 a 10 e são estimativas editoriais, não medições acústicas. Servem para comparar gêneros, não para decretar nada."),
                ("As listas", "A ordem segue a popularidade e a relevância de cada artista no gênero, e os nomes em destaque formam o núcleo da lista. Um artista pode aparecer em vários gêneros, e alguns casos de fronteira entram por sua ligação com a cena. Os links abrem uma busca no YouTube."),
