@@ -12,6 +12,8 @@ from bands_extra import EXTRA, BRAZIL_PT
 from kinds import kind, GENRE, FUSION
 
 SITE = "https://typesofrock.biblioverse.org"
+CF_TOKEN = 'f22fcefacd69491e967e3e435a0d5b1e'
+CF_SNIPPET = f'''<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "{CF_TOKEN}"}}'></script><!-- End Cloudflare Web Analytics -->'''
 LISTS = json.load(open(os.path.join(HERE, "lists.json"), encoding="utf8"))
 GENRES = genres_1.GENRES + genres_2.GENRES + genres_3.GENRES + genres_4.GENRES
 BY = {g["id"]: g for g in GENRES}
@@ -216,6 +218,7 @@ class Page:
 <footer><div class="wrap"><span>© {BUILT[:4]} BiblioVerse · {e(t['footer'])}</span><span><a href="{self.href(depth, p['about'])}">{e(t['nav']['about'])}</a> · <a href="{self.href(depth, p['about'])}#privacy">{e(PRIVACY[lang]['h'])}</a> · <a href="https://biblioverse.org">BiblioVerse</a></span></div></footer>
 <script src="{assets}assets/data-{lang}.js"></script>
 <script src="{assets}assets/rock.js"></script>
+{CF_SNIPPET}
 </body>
 </html>
 """
@@ -440,7 +443,9 @@ def page_about(pg):
     secs += f"<h2>{e(t['kindsH'])}</h2><p>{e(t['kindsP'])}</p><ul>" + "".join(f"<li><b>{e(t['kinds'][k])}</b>: {e(t['kindsDef'][k])}</li>" for k in ("genre", "sub", "fusion")) + "</ul>"
     pv = PRIVACY[L]
     secs += f'<section id="privacy" class="privacy"><h2>{e(pv["h"])}</h2><p class="lead">{e(pv["lead"])}</p>'
-    secs += "".join(f"<h3>{e(h)}</h3><p>{e(p)}</p>" for h, p in pv["items"])
+    secs += "".join(f"<h3>{e(h)}</h3><p>{e(p)}</p>" for h, p in pv["items"][:1])
+    secs += f"<h3>{e(pv['cf'][0])}</h3>{pv['cf'][1]}"
+    secs += "".join(f"<h3>{e(h)}</h3><p>{e(p)}</p>" for h, p in pv["items"][1:])
     secs += f'<p>{e(pv["contact"])} <a href="{PRIVACY["link"]}" target="_blank" rel="noopener">LinkedIn</a>.</p><p class="mono">{e(pv["updated"])}</p></section>'
     body = f"""<div class="wrap"><div class="page-head"><h1>{e(t['aboutH'])}</h1></div><div class="prose" style="padding-bottom:60px">{secs}</div></div>"""
     pg.write(pg.p["about"], PATHS["en" if L == "pt" else "pt"]["about"], 0, t["aboutH"], t["aboutDesc"], body, "about", kind="AboutPage")
@@ -499,7 +504,7 @@ def main():
             page_genre(pg, g, i)
     redirects()
     # 404, sitemap, robots
-    notfound = open(os.path.join(HERE, "404.tpl"), encoding="utf8").read()
+    notfound = open(os.path.join(HERE, "404.tpl"), encoding="utf8").read().replace("{CF_SNIPPET}", CF_SNIPPET)
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf8", newline="\n").write(notfound)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for u, pt, en in URLS:

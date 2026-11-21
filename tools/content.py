@@ -90,20 +90,20 @@ PROMO = """<aside class="promo" id="promo" aria-label="Anúncio: aulas de músic
 
 
 PRIVACY = dict(
-    pt=dict(h="Política de privacidade", lead="Em resumo: o Tipos de Rock não coleta nada sobre você.", contact="Dúvidas? Fale com a BiblioVerse no", updated="Atualizada em 31 de outubro de 2026.", items=[
-        ("O que não fazemos", "O site não tem cadastro, formulários, cookies próprios, ferramentas de análise nem rastreamento de anúncios. Não pedimos nem guardamos dados pessoais."),
+    pt=dict(h="Política de privacidade", lead="Em resumo: o Tipos de Rock não tem cadastro nem cookies próprios; só conta visitas de forma agregada, sem identificar ninguém.", contact="Dúvidas? Fale com a BiblioVerse no", updated="Atualizada em 31 de outubro de 2026.", items=[
+        ("O que não fazemos", "O site não tem cadastro, formulários, cookies próprios nem rastreamento de anúncios. Não pedimos nem guardamos dados pessoais."),
         ("O que fica no seu aparelho", "O navegador guarda uma única marcação, para o anúncio de aulas aparecer só no primeiro acesso. Ela não contém dados pessoais, não é enviada a ninguém e some quando você limpa os dados do navegador. Os esboços sonoros e as contas do Laboratório são feitos no seu próprio navegador, sem enviar nada."),
         ("Serviços envolvidos", "Para carregar as páginas, o navegador se conecta ao GitHub Pages (hospedagem), ao Google Fonts (fontes) e ao biblioverse.org (barra da BiblioVerse no topo). Esses serviços recebem os dados técnicos comuns de qualquer visita, como o endereço IP, e seguem as próprias políticas de privacidade."),
         ("Links externos e anúncio", "Os links de artistas e músicas abrem uma busca no YouTube. O anúncio leva ao WhatsApp, ao e-mail ou ao site de Luciano Carlos Cunha, e o site não fica sabendo se você clicou. O que você enviar por esses canais é tratado por quem os opera, conforme as regras deles."),
         ("Seus direitos", "Como não mantemos dados pessoais, não há registro seu para consultar, corrigir ou apagar aqui. Quem está no Brasil tem os direitos previstos na LGPD e pode exercê-los diretamente junto aos serviços citados acima."),
-    ]),
-    en=dict(h="Privacy policy", lead="In short: Types of Rock collects nothing about you.", contact="Questions? Reach BiblioVerse on", updated="Last updated October 31, 2026.", items=[
-        ("What we don't do", "The site has no sign-ups, forms, first-party cookies, analytics or ad tracking. We neither request nor keep personal data."),
+    ], cf=("Contagem de visitas", '<p>Para saber quantas pessoas visitam o site e quais páginas leem, usamos o Cloudflare Web Analytics. Ele não grava cookies, não guarda nada no seu aparelho e não segue você por outros sites: só conta as visualizações de página, com dados como o país, o aparelho e a página de onde você veio. Nós só vemos os totais, nunca quem você é. A Cloudflare trata esses dados segundo a <a href="https://www.cloudflare.com/pt-br/privacypolicy/" target="_blank" rel="noopener">política de privacidade dela</a>.</p>')),
+    en=dict(h="Privacy policy", lead="In short: Types of Rock has no sign-ups or first-party cookies; it only counts visits in aggregate, without identifying anyone.", contact="Questions? Reach BiblioVerse on", updated="Last updated October 31, 2026.", items=[
+        ("What we don't do", "The site has no sign-ups, forms, first-party cookies or ad tracking. We neither request nor keep personal data."),
         ("What stays on your device", "The English version stores nothing in your browser. The sound sketches and the Lab's math run in your own browser and send nothing."),
         ("Services involved", "To load the pages, your browser connects to GitHub Pages (hosting), Google Fonts (fonts) and biblioverse.org (the BiblioVerse bar at the top). These services receive the usual technical data of any visit, such as your IP address, and follow their own privacy policies."),
         ("External links", "Artist and song links open a YouTube search, which follows YouTube's own rules. The site doesn't know whether you clicked."),
         ("Your rights", "Since we keep no personal data, there is no record of you here to access, correct or delete. You can exercise your data rights directly with the services named above."),
-    ]),
+    ], cf=("Visit counts", '<p>To know how many people visit and which pages they read, the site uses Cloudflare Web Analytics. It sets no cookies, stores nothing on your device and doesn’t follow you across sites: it only counts page views, with details like the country, the device and the page you came from. We only see the totals, never who you are. Cloudflare handles this under <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">its privacy policy</a>.</p>')),
     link="https://www.linkedin.com/company/biblioverse.org",
 )
 
