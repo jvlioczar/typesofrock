@@ -1,13 +1,13 @@
 # Raízes, tronco do rock'n'roll e a expansão dos anos 60.
 # G(id, nome_pt, nome_en, ano, clado, pais, similares, genes externos, lugar_pt, lugar_en,
 #   genoma [distorção, velocidade, peso, virtuosismo, melodia, escuridão, teatralidade, experimentação],
-#   som (bpm, bateria, riff), lista (chave de lists.json ou nomes), pt [contexto, som, diferença], en [...])
+#   lista (chave de lists.json ou nomes), pt [contexto, som, diferença], en [...])
 from model import G
 
 GENRES = [
 G("blues", "Blues", "Blues", 1900, "raizes", [], ["gospel", "rnb", "country"], ["work-songs", "spirituals"],
   "Delta do Mississippi, EUA", "Mississippi Delta, USA",
-  [2, 3, 2, 6, 6, 7, 3, 3], (76, "shuffle", "blues"),
+  [2, 3, 2, 6, 6, 7, 3, 3],
   ["Robert Johnson", "Muddy Waters", "Howlin' Wolf", "B.B. King", "John Lee Hooker", "Bessie Smith", "Lead Belly", "Elmore James", "Willie Dixon", "Albert King", "T-Bone Walker", "Buddy Guy", "Freddie King", "Etta James", "Sister Rosetta Tharpe", "Son House", "Ma Rainey", "Blind Lemon Jefferson"],
   ["Nasceu entre descendentes de africanos escravizados no sul dos Estados Unidos, depois da abolição, a partir de cantos de trabalho e spirituals. A Grande Migração levou o blues para Chicago, onde ele trocou o violão pela guitarra elétrica e preparou o terreno para tudo o que viria.",
    "Doze compassos, pergunta e resposta entre voz e instrumento, e as blue notes: notas que caem entre as teclas do piano e soam como lamento. A forma é simples de propósito, porque o que importa é o timbre, o atraso e a inflexão.",
@@ -18,18 +18,18 @@ G("blues", "Blues", "Blues", 1900, "raizes", [], ["gospel", "rnb", "country"], [
 
 G("gospel", "Gospel", "Gospel", 1920, "raizes", [], ["blues", "rnb"], ["spirituals"],
   "Igrejas negras do sul dos EUA", "Black churches of the US South",
-  [0, 4, 1, 5, 8, 2, 7, 2], (108, "shuffle", "major"),
+  [0, 4, 1, 5, 8, 2, 7, 2],
   ["Sister Rosetta Tharpe", "Mahalia Jackson", "Thomas A. Dorsey", "The Soul Stirrers", "The Staple Singers", "Clara Ward", "The Dixie Hummingbirds", "James Cleveland", "Five Blind Boys of Mississippi", "Marion Williams", "The Swan Silvertones", "Golden Gate Quartet"],
-  ["Tomou forma nas igrejas negras americanas no início do século XX, com Thomas Dorsey unindo a devoção ao balanço do blues. Era música comunitária, feita para levar a congregação ao êxtase, e formou muitos dos cantores que depois inventariam o soul e o rock'n'roll.",
+  ["Tomou forma nas igrejas negras americanas nas primeiras décadas do século XX. Nos anos 1930, em Chicago, Thomas Dorsey uniu a devoção ao balanço do blues. Era música comunitária, feita para levar a congregação ao êxtase, e formou muitos dos cantores que depois inventariam o soul e o rock'n'roll.",
    "Coros em pergunta e resposta, palmas no contratempo, piano e órgão martelados e vozes que sobem até o limite do grito. Sister Rosetta Tharpe acrescentou guitarra elétrica já nos anos 1930 e 1940.",
    "O gene que o gospel passou adiante é o da performance em transe: o grito de Little Richard e a entrega física do palco vêm da igreja. Difere do blues pelo tom coletivo e pela esperança, onde o blues costuma ser íntimo e melancólico."],
-  ["It took shape in Black American churches in the early twentieth century, as Thomas Dorsey joined devotion to the swing of blues. It was communal music built to lift a congregation into ecstasy, and it trained many of the singers who later invented soul and rock'n'roll.",
+  ["It took shape in Black American churches in the first decades of the twentieth century. In 1930s Chicago, Thomas Dorsey joined devotion to the swing of blues. It was communal music built to lift a congregation into ecstasy, and it trained many of the singers who later invented soul and rock'n'roll.",
    "Call-and-response choirs, off-beat clapping, hammered piano and organ, and voices climbing to the edge of a scream. Sister Rosetta Tharpe was already adding electric guitar in the 1930s and 1940s.",
    "The gene gospel passed on is performance as trance: Little Richard's shriek and the physical surrender of the stage come from church. It differs from blues through its collective tone and hope, where blues tends to be intimate and melancholic."]),
 
 G("country", "Country", "Country", 1922, "raizes", [], ["folk", "blues"], ["appalachian"],
   "Apalaches e sul dos EUA", "Appalachia and the US South",
-  [1, 4, 1, 5, 8, 3, 3, 2], (112, "twist", "major"),
+  [1, 4, 1, 5, 8, 3, 3, 2],
   ["Hank Williams", "Jimmie Rodgers", "The Carter Family", "Patsy Cline", "Johnny Cash", "Merle Haggard", "Willie Nelson", "Dolly Parton", "Waylon Jennings", "Bob Wills", "George Jones", "Loretta Lynn", "Bill Monroe", "Kris Kristofferson"],
   ["Nasceu da música rural de brancos pobres do sul americano, mistura de baladas britânicas, banjo de origem africana e blues. O rádio e os primeiros discos dos anos 1920 transformaram uma tradição regional em indústria, com Nashville como capital.",
    "Violões, steel guitar, violino, vocais anasalados e histórias diretas sobre amor, trabalho e perda. O ritmo galopante do boom-chick e o twang da guitarra Telecaster são suas marcas mais herdadas.",
@@ -40,7 +40,7 @@ G("country", "Country", "Country", 1922, "raizes", [], ["folk", "blues"], ["appa
 
 G("folk", "Folk", "Folk", 1930, "raizes", [], ["country", "blues"], ["appalachian"],
   "EUA e Reino Unido", "USA and UK",
-  [0, 3, 1, 4, 8, 4, 2, 2], (96, "soft", "clean"),
+  [0, 3, 1, 4, 8, 4, 2, 2],
   ["Woody Guthrie", "Pete Seeger", "Bob Dylan", "Joan Baez", "Lead Belly", "Peter, Paul and Mary", "The Weavers", "Odetta", "Nick Drake", "Joni Mitchell", "Fairport Convention", "Simon & Garfunkel", "Donovan"],
   ["O folk moderno foi o resgate urbano de canções tradicionais, ligado a sindicatos e causas sociais nos EUA da Depressão. Nos anos 60, em Greenwich Village, virou a voz dos direitos civis e da oposição à guerra.",
    "Violão dedilhado, voz em primeiro plano, harmonias simples e letras que dizem alguma coisa. O arranjo mínimo existe para que a palavra chegue inteira ao ouvinte.",
@@ -51,7 +51,7 @@ G("folk", "Folk", "Folk", 1930, "raizes", [], ["country", "blues"], ["appalachia
 
 G("rnb", "Rhythm and Blues", "Rhythm and Blues", 1945, "raizes", ["blues", "gospel"], ["rock-n-roll", "funk-rock"], ["jazz"],
   "Cidades dos EUA no pós-guerra", "Postwar US cities",
-  [2, 6, 3, 5, 7, 3, 6, 3], (132, "shuffle", "blues"),
+  [2, 6, 3, 5, 7, 3, 6, 3],
   ["Louis Jordan", "Ray Charles", "Ruth Brown", "Fats Domino", "Big Joe Turner", "Sam Cooke", "Bo Diddley", "Big Mama Thornton", "Wynonie Harris", "Jackie Brenston", "Ike Turner", "The Drifters", "Etta James"],
   ["O termo substituiu \"race records\" nas paradas de 1949 e nomeava a música negra urbana do pós-guerra. Com a economia aquecida, as big bands encolheram para combos pequenos e barulhentos, ideais para dançar em clubes e tocar nas jukeboxes.",
    "Backbeat pesado, saxofone que grita, piano boogie-woogie, guitarra elétrica e vocais fortes. O pulso vem do jump blues, uma herança do swing acelerada para o salão.",
@@ -62,7 +62,7 @@ G("rnb", "Rhythm and Blues", "Rhythm and Blues", 1945, "raizes", ["blues", "gosp
 
 G("rock-n-roll", "Rock and Roll", "Rock and Roll", 1951, "tronco", ["rnb", "country", "gospel", "blues"], ["rockabilly", "rnb", "beat"], [],
   "Memphis e Sul dos EUA", "Memphis and the US South",
-  [3, 7, 3, 5, 8, 2, 7, 3], (168, "rock", "blues"),
+  [3, 7, 3, 5, 8, 2, 7, 3],
   ["Chuck Berry", "Little Richard", "Elvis Presley", "Bill Haley & His Comets", "Fats Domino", "Jerry Lee Lewis", "Buddy Holly", "Bo Diddley", "Sister Rosetta Tharpe", "Eddie Cochran", "Ritchie Valens", "Gene Vincent", "The Everly Brothers", "Ike Turner", "Sam Cooke", "Cliff Richard"],
   ["A explosão aconteceu quando jovens americanos com dinheiro no bolso, rádios portáteis e nenhuma vontade de ouvir os pais encontraram a música negra via DJs como Alan Freed. Em plena segregação, o gênero misturou plateias e virou o primeiro grande pânico moral da cultura adolescente.",
    "Backbeat na caixa, riff de guitarra com duas notas, piano martelado, sax e canções de dois minutos sobre carros, escola e dança. A forma ainda é o blues de doze compassos, mas com pressa.",
@@ -73,7 +73,7 @@ G("rock-n-roll", "Rock and Roll", "Rock and Roll", 1951, "tronco", ["rnb", "coun
 
 G("rockabilly", "Rockabilly", "Rockabilly", 1954, "tronco", ["country", "rnb"], ["rock-n-roll", "surf", "country"], [],
   "Sun Records, Memphis", "Sun Records, Memphis",
-  [2, 8, 2, 5, 7, 2, 6, 3], (176, "twist", "blues"), "rockabilly",
+  [2, 8, 2, 5, 7, 2, 6, 3], "rockabilly",
   ["Foi a cruza direta entre jovens brancos do Sul e o R&B que ouviam escondido. No estúdio Sun, em Memphis, Sam Phillips procurava alguém que cantasse como um artista negro, e Elvis apareceu em 1954 com \"That's All Right\".",
    "Baixo acústico estalado no slap, guitarra limpa com eco de fita, voz com soluço e quase nenhuma bateria nas primeiras gravações. Soa ágil, seco e cheio de espaço.",
    "Do rock'n'roll mais amplo, separa-se pelo DNA country dominante e pelo slapback. Foi uma linhagem curta, porém resistente: voltou com Stray Cats nos anos 80 e continua viva em cenas de nicho, como um fóssil vivo."],
@@ -83,7 +83,7 @@ G("rockabilly", "Rockabilly", "Rockabilly", 1954, "tronco", ["country", "rnb"], 
 
 G("surf", "Surf Rock", "Surf Rock", 1960, "tronco", ["rock-n-roll"], ["rockabilly", "garage-rock"], [],
   "Sul da Califórnia", "Southern California",
-  [3, 8, 2, 6, 7, 2, 2, 3], (164, "twist", "minor"),
+  [3, 8, 2, 6, 7, 2, 2, 3],
   ["Dick Dale", "The Beach Boys", "The Ventures", "The Surfaris", "The Chantays", "Jan and Dean", "The Shadows", "The Trashmen", "The Bel-Airs", "Agent Orange", "Man or Astro-man?", "The Pyramids"],
   ["Era a trilha da juventude das praias da Califórnia no começo dos anos 60, um período de otimismo, carros e pranchas. Dick Dale testava amplificadores com Leo Fender até o limite, e as bandas tocavam em salões de baile chamados stomps.",
    "Guitarra com reverb de mola encharcado, palhetada alternada frenética, escalas de sabor árabe e bateria galopante. O vocal é opcional: boa parte do repertório é instrumental, e os Beach Boys acrescentaram as harmonias.",
@@ -94,18 +94,18 @@ G("surf", "Surf Rock", "Surf Rock", 1960, "tronco", ["rock-n-roll"], ["rockabill
 
 G("beat", "Beat / Invasão Britânica", "Beat / British Invasion", 1962, "tronco", ["rock-n-roll", "rnb"], ["garage-rock", "power-pop", "folk-rock"], [],
   "Liverpool e Londres", "Liverpool and London",
-  [3, 7, 3, 5, 9, 2, 4, 5], (152, "rock", "major"),
+  [3, 7, 3, 5, 9, 2, 4, 5],
   ["The Beatles", "The Rolling Stones", "The Kinks", "The Who", "The Animals", "The Hollies", "The Searchers", "Gerry and the Pacemakers", "The Dave Clark Five", "Herman's Hermits", "The Zombies", "Manfred Mann", "The Yardbirds", "Small Faces", "The Spencer Davis Group"],
   ["Um caso clássico de isolamento geográfico: os discos americanos chegavam aos portos britânicos e adolescentes do pós-guerra os reinterpretavam em porões como o Cavern. Em 1964 a mutação voltou aos EUA com os Beatles no programa de Ed Sullivan, e dominou as paradas.",
    "Duas guitarras, baixo e bateria, harmonias vocais, refrões imediatos e o \"beat\" constante em colcheias. É o formato enxuto que passou a definir a palavra banda.",
-   "Inventou a banda autossuficiente, que compõe e toca o próprio repertório. Difere do rock'n'roll pela prioridade da composição e da harmonia vocal, e esse salto preparou todas as ramificações dos anos 60."],
+   "Popularizou a banda autossuficiente, que compõe e toca o próprio repertório, modelo que os Crickets de Buddy Holly já seguiam. Difere do rock'n'roll pela prioridade da composição e da harmonia vocal, e esse salto preparou todas as ramificações dos anos 60."],
   ["A classic case of geographic isolation: American records reached British ports, and postwar teenagers reinterpreted them in cellars like the Cavern. In 1964 the mutation returned to the US with the Beatles on Ed Sullivan and took over the charts.",
    "Two guitars, bass and drums, vocal harmonies, immediate choruses and a steady eighth-note beat. It is the lean format that came to define the word band.",
-   "It invented the self-sufficient band that writes and plays its own repertoire. It differs from rock'n'roll through its priority on songwriting and vocal harmony, a leap that set up every 1960s branch."]),
+   "It popularized the self-sufficient band that writes and plays its own repertoire, a model Buddy Holly's Crickets already followed. It differs from rock'n'roll through its priority on songwriting and vocal harmony, a leap that set up every 1960s branch."]),
 
 G("garage-rock", "Garage Rock", "Garage Rock", 1963, "tronco", ["beat", "surf", "rock-n-roll"], ["punk-rock", "beat", "indie-rock"], [],
   "Subúrbios dos EUA", "American suburbs",
-  [7, 7, 4, 2, 6, 4, 4, 3], (160, "punk", "power"), "garage-rock",
+  [7, 7, 4, 2, 6, 4, 4, 3], "garage-rock",
   ["Depois dos Beatles, milhares de adolescentes americanos montaram bandas em garagens de casa, com equipamento barato e nenhum treino. A cena dos anos 60 foi registrada em compactos regionais, e voltou no começo dos anos 2000 com a nova onda de The Strokes, White Stripes e Arctic Monkeys.",
    "Guitarras saturadas e fuzz acidental, órgão barato, gravações ruidosas, vocal berrado e dois ou três acordes tocados com urgência.",
    "O amadorismo é a característica principal, não um defeito. Difere do beat pela falta de polimento e de harmonia e é considerado o elo direto para o punk, que transformaria essa limitação em manifesto."],
@@ -115,7 +115,7 @@ G("garage-rock", "Garage Rock", "Garage Rock", 1963, "tronco", ["beat", "surf", 
 
 G("blues-rock", "Blues Rock", "Blues Rock", 1964, "tronco", ["blues", "beat"], ["hard-rock", "southern-rock", "classic-rock"], [],
   "Londres e Chicago", "London and Chicago",
-  [6, 5, 5, 8, 6, 4, 4, 4], (112, "shuffle", "blues"), "blues-rock",
+  [6, 5, 5, 8, 6, 4, 4, 4], "blues-rock",
   ["Jovens britânicos colecionavam discos de Chicago com devoção quase religiosa. Bandas como Yardbirds, Cream e os Bluesbreakers devolveram o blues amplificado aos Estados Unidos, onde ele tinha sido marginalizado, e artistas americanos como Paul Butterfield seguiram o mesmo caminho.",
    "Guitarra com overdrive de válvula, solos longos em pentatônica, vibrato largo, baixo e bateria em expansão e estruturas de doze compassos que viram plataforma para improviso.",
    "Difere do blues pelo volume e pela duração dos solos, e do hard rock por ainda se submeter à forma e ao sentimento do blues. É o gargalo pelo qual a guitarra virtuosa entrou no rock."],
@@ -125,7 +125,7 @@ G("blues-rock", "Blues Rock", "Blues Rock", 1964, "tronco", ["blues", "beat"], [
 
 G("folk-rock", "Folk Rock", "Folk Rock", 1965, "tronco", ["folk", "beat"], ["psychedelic-rock", "country", "southern-rock"], [],
   "Los Angeles e Nova York", "Los Angeles and New York",
-  [2, 4, 2, 4, 9, 3, 2, 4], (108, "soft", "clean"),
+  [2, 4, 2, 4, 9, 3, 2, 4],
   ["Bob Dylan", "The Byrds", "Simon & Garfunkel", "Crosby, Stills, Nash & Young", "Neil Young", "Buffalo Springfield", "The Mamas & the Papas", "Fairport Convention", "The Turtles", "The Band", "Creedence Clearwater Revival", "Steeleye Span", "R.E.M.", "Tom Petty and the Heartbreakers"],
   ["Em 1965, os Byrds eletrificaram \"Mr. Tambourine Man\" e Dylan foi vaiado em Newport por plugar a guitarra. O choque simbolizou o encontro entre a consciência política do folk e o alcance das rádios de rock.",
    "Guitarras de 12 cordas, harmonias vocais de arco, tempos médios e letras com tom poético ou de protesto. O som é arejado e brilhante, com a voz sempre clara.",
@@ -136,7 +136,7 @@ G("folk-rock", "Folk Rock", "Folk Rock", 1965, "tronco", ["folk", "beat"], ["psy
 
 G("psychedelic-rock", "Rock Psicodélico", "Psychedelic Rock", 1965, "expansao", ["folk-rock", "garage-rock", "blues-rock"], ["art-rock", "progressive-rock", "krautrock"], ["indian"],
   "São Francisco e Londres", "San Francisco and London",
-  [5, 4, 4, 6, 7, 5, 7, 10], (96, "soft", "drone"), "rock-psicodelico",
+  [5, 4, 4, 6, 7, 5, 7, 10], "rock-psicodelico",
   ["Veio com o LSD, a contracultura, os hippies de Haight-Ashbury e a Swinging London. A oposição ao Vietnã e o Verão do Amor de 1967 criaram um ambiente em que a música queria alterar a consciência, com o estúdio tratado como instrumento.",
    "Fitas invertidas, cítara e escalas indianas, fuzz e wah-wah, faixas longas, drones e letras oníricas. Os instrumentos mudam de textura constantemente, como se o som nunca parasse de escorrer.",
    "Foi a grande radiação adaptativa da árvore: dela saem progressivo, art rock, krautrock e parte do heavy metal. Diferencia-se pelo objetivo de produzir uma experiência sensorial, em vez de só uma canção."],
@@ -146,7 +146,7 @@ G("psychedelic-rock", "Rock Psicodélico", "Psychedelic Rock", 1965, "expansao",
 
 G("classic-rock", "Rock Clássico", "Classic Rock", 1967, "tronco", ["blues-rock", "beat", "psychedelic-rock"], ["hard-rock", "arena-rock", "southern-rock"], [],
   "Reino Unido e EUA", "UK and USA",
-  [5, 5, 5, 7, 8, 3, 6, 6], (120, "rock", "power"), "rock-classico",
+  [5, 5, 5, 7, 8, 3, 6, 6], "rock-classico",
   ["O rótulo nasceu nas rádios FM americanas dos anos 80 para reunir o repertório de álbuns de 1965 a 1980. Mais que um estilo, é a era em que o LP virou forma de arte, os festivais viraram ritos de massa e a banda de rock se tornou instituição.",
    "Guitarras com drive médio, riffs memoráveis, baixo e bateria sólidos, teclados de apoio, vocais fortes e refrões feitos para estádio.",
    "Define-se menos pela técnica e mais pela seleção natural: é o que sobreviveu nas rádios. É mais amplo que o hard rock e menos experimental que o progressivo, e funciona como o tronco grosso de onde tudo parece partir."],
@@ -156,7 +156,7 @@ G("classic-rock", "Rock Clássico", "Classic Rock", 1967, "tronco", ["blues-rock
 
 G("art-rock", "Art Rock", "Art Rock", 1967, "expansao", ["psychedelic-rock", "beat"], ["progressive-rock", "glam-rock", "post-punk"], ["avantgarde"],
   "Nova York e Londres", "New York and London",
-  [4, 4, 3, 7, 7, 5, 8, 9], (104, "soft", "minor"),
+  [4, 4, 3, 7, 7, 5, 8, 9],
   ["The Velvet Underground", "David Bowie", "Roxy Music", "Frank Zappa", "Brian Eno", "The Beach Boys", "Talking Heads", "Peter Gabriel", "Kate Bush", "Pink Floyd", "Sparks", "King Crimson", "Radiohead", "Scott Walker"],
   ["No final dos anos 60, o rock já era tratado como arte com A maiúsculo: Pet Sounds e Sgt. Pepper apontaram o caminho e Andy Warhol apadrinhou o Velvet Underground. Escolas de arte britânicas forneceram parte dos músicos.",
    "Não tem um som único. Combina orquestra, ruído, formas pouco usuais, conceitos e letras literárias, com a intenção artística acima da fórmula.",
@@ -167,7 +167,7 @@ G("art-rock", "Art Rock", "Art Rock", 1967, "expansao", ["psychedelic-rock", "be
 
 G("funk-rock", "Funk Rock", "Funk Rock", 1968, "tronco", ["psychedelic-rock", "rnb"], ["rap-rock", "alternative-metal", "blues-rock"], ["funk"],
   "EUA", "USA",
-  [6, 6, 5, 8, 6, 3, 7, 6], (104, "funk", "power"),
+  [6, 6, 5, 8, 6, 3, 7, 6],
   ["Sly and the Family Stone", "Funkadelic", "Jimi Hendrix", "Red Hot Chili Peppers", "Faith No More", "Living Colour", "Parliament", "Rick James", "Prince", "Fishbone", "Extreme", "Mother's Finest", "Primus", "Lenny Kravitz"],
   ["Nos anos de luta pelos direitos civis e de experimentação psicodélica, artistas negros como Sly Stone e George Clinton conectaram a guitarra do rock ao groove de James Brown. Nos anos 80 a fusão foi reacendida em Los Angeles e deu origem ao funk metal.",
    "Baixo slap em primeiro plano, bateria sincopada com ênfase no um, guitarra distorcida alternando riff e funk de wah-wah.",
@@ -178,7 +178,7 @@ G("funk-rock", "Funk Rock", "Funk Rock", 1968, "tronco", ["psychedelic-rock", "r
 
 G("hard-rock", "Hard Rock", "Hard Rock", 1967, "peso", ["blues-rock", "garage-rock", "psychedelic-rock"], ["heavy-metal", "classic-rock", "glam-metal"], [],
   "Reino Unido e EUA", "UK and USA",
-  [8, 6, 8, 7, 7, 4, 7, 4], (126, "rock", "power"), "hard-rock",
+  [8, 6, 8, 7, 7, 4, 7, 4], "hard-rock",
   ["Quando o blues rock encontrou amplificadores Marshall mais potentes, o volume virou fim em si. Cream, Hendrix, Led Zeppelin e Deep Purple encheram arenas no fim dos anos 60, enquanto o sonho hippie esfriava e o público queria catarse.",
    "Riffs de power chords, guitarra saturada, bateria pesada, vozes agudas e solos. Em comparação com o blues rock, a estrutura fica mais fechada e o refrão pede para ser gritado.",
    "Do blues rock herdou a pentatônica, mas colocou o riff no comando. Do heavy metal difere porque mantém o balanço e a sensualidade do blues, sem a escuridão e a precisão mecânica do metal."],
@@ -188,7 +188,7 @@ G("hard-rock", "Hard Rock", "Hard Rock", 1967, "peso", ["blues-rock", "garage-ro
 
 G("krautrock", "Krautrock", "Krautrock", 1968, "expansao", ["psychedelic-rock", "art-rock"], ["post-rock", "post-punk", "progressive-rock"], ["electronic", "avantgarde"],
   "Alemanha Ocidental", "West Germany",
-  [4, 6, 3, 5, 3, 5, 3, 10], (132, "motorik", "drone"),
+  [4, 6, 3, 5, 3, 5, 3, 10],
   ["Can", "Neu!", "Kraftwerk", "Faust", "Tangerine Dream", "Amon Düül II", "Harmonia", "Ash Ra Tempel", "Cluster", "Popol Vuh", "Guru Guru", "La Düsseldorf"],
   ["Filhos da geração da guerra rejeitavam tanto o passado nazista quanto o domínio cultural anglo-americano, e procuraram uma música que não devesse nada ao blues. Isolados em Colônia, Düsseldorf e Berlim, criaram um ramo próprio.",
    "A batida motorik, um pulso reto e hipnótico, repetições longas, sintetizadores primitivos, fita manipulada e improviso coletivo sem solista.",
@@ -199,7 +199,7 @@ G("krautrock", "Krautrock", "Krautrock", 1968, "expansao", ["psychedelic-rock", 
 
 G("progressive-rock", "Rock Progressivo", "Progressive Rock", 1968, "expansao", ["psychedelic-rock", "art-rock"], ["art-rock", "progressive-metal", "krautrock"], ["jazz"],
   "Reino Unido", "UK",
-  [4, 5, 4, 10, 7, 5, 9, 9], (112, "soft", "arp"), "rock-progressivo",
+  [4, 5, 4, 10, 7, 5, 9, 9], "rock-progressivo",
   ["No Reino Unido do fim dos anos 60, músicos com formação erudita e gravadoras dispostas a arriscar colocaram o rock no formato do álbum conceitual. Era a ideia de que o rock podia competir com a música clássica em ambição.",
    "Compassos ímpares, mudanças de andamento, suítes de vinte minutos, teclados Mellotron e Moog, instrumentistas virtuosos e letras de fantasia ou filosofia.",
    "Do psicodélico herdou a expansão, mas substituiu o acaso pela composição rigorosa. Do art rock se diferencia pelo virtuosismo declarado, e essa complexidade o tornaria alvo perfeito do punk."],
@@ -209,7 +209,7 @@ G("progressive-rock", "Rock Progressivo", "Progressive Rock", 1968, "expansao", 
 
 G("latin-rock", "Rock Latino", "Latin Rock", 1969, "expansao", ["blues-rock", "psychedelic-rock"], ["tropicalia", "funk-rock", "brazilian-rock"], ["latin"],
   "São Francisco e América Latina", "San Francisco and Latin America",
-  [5, 6, 4, 8, 8, 3, 5, 6], (116, "funk", "minor"),
+  [5, 6, 4, 8, 8, 3, 5, 6],
   ["Santana", "Soda Stereo", "Caifanes", "Maná", "Los Fabulosos Cadillacs", "Café Tacvba", "Héroes del Silencio", "Charly García", "Los Bunkers", "Molotov", "Malo", "Luis Alberto Spinetta", "El Tri", "Enanitos Verdes"],
   ["Santana levou guitarra e percussão afro-latina ao palco de Woodstock em 1969. Em paralelo, na Argentina, no México e em outros países, o rock em espanhol cresceu sob ditaduras e censura, e explodiu nos anos 80 com o movimento Rock en Tu Idioma.",
    "Guitarras melódicas com sustain, congas e timbales, ritmos de clave, e em muitos casos letras em espanhol sobre política e vida urbana.",
@@ -220,7 +220,7 @@ G("latin-rock", "Rock Latino", "Latin Rock", 1969, "expansao", ["blues-rock", "p
 
 G("tropicalia", "Tropicália", "Tropicália", 1967, "expansao", ["psychedelic-rock", "beat"], ["art-rock", "latin-rock", "brazilian-rock"], ["bossa"],
   "Bahia e São Paulo, Brasil", "Bahia and São Paulo, Brazil",
-  [4, 5, 2, 6, 9, 4, 8, 10], (112, "funk", "major"),
+  [4, 5, 2, 6, 9, 4, 8, 10],
   ["Os Mutantes", "Caetano Veloso", "Gilberto Gil", "Gal Costa", "Tom Zé", "Nara Leão", "Rogério Duprat", "Torquato Neto", "Novos Baianos", "Rita Lee", "Secos & Molhados", "Raul Seixas"],
   ["Em plena ditadura militar, Caetano Veloso, Gilberto Gil e Os Mutantes recorreram à antropofagia de Oswald de Andrade: devorar a guitarra estrangeira sem abandonar o Brasil. O movimento durou pouco, com a prisão e o exílio de Caetano e Gil, mas transformou a música brasileira.",
    "Guitarra fuzz ao lado de berimbau e arranjos orquestrais de Rogério Duprat, colagem de bolero, baião e psicodelia, sempre com ironia e melodia popular.",
@@ -231,7 +231,7 @@ G("tropicalia", "Tropicália", "Tropicália", 1967, "expansao", ["psychedelic-ro
 
 G("southern-rock", "Southern Rock", "Southern Rock", 1969, "tronco", ["blues-rock", "country", "folk-rock"], ["blues-rock", "classic-rock", "country"], [],
   "Sul dos EUA", "US South",
-  [5, 5, 5, 8, 8, 2, 4, 3], (112, "shuffle", "blues"),
+  [5, 5, 5, 8, 8, 2, 4, 3],
   ["The Allman Brothers Band", "Lynyrd Skynyrd", "ZZ Top", "The Marshall Tucker Band", "Molly Hatchet", "Blackfoot", "The Outlaws", "Black Oak Arkansas", "The Black Crowes", "38 Special", "Kings of Leon", "Drive-By Truckers"],
   ["O sul americano reivindicou o blues e o country que nasceram em seu território, em um período de identidade regional contraditória após as lutas pelos direitos civis. A gravadora Capricorn, em Macon, na Geórgia, foi o centro da cena.",
    "Duas ou três guitarras harmonizadas, slide guitar, longas jams ao estilo Allman, piano honky-tonk e sotaque sulista.",
@@ -242,7 +242,7 @@ G("southern-rock", "Southern Rock", "Southern Rock", 1969, "tronco", ["blues-roc
 
 G("heavy-metal", "Heavy Metal", "Heavy Metal", 1969, "peso", ["hard-rock", "blues-rock", "psychedelic-rock"], ["hard-rock", "doom-metal", "nwobhm"], [],
   "Birmingham, Inglaterra", "Birmingham, England",
-  [9, 6, 9, 8, 6, 9, 8, 5], (120, "gallop", "minor"),
+  [9, 6, 9, 8, 6, 9, 8, 5],
   ["Black Sabbath", "Judas Priest", "Iron Maiden", "Metallica", "Motörhead", "Ozzy Osbourne", "Dio", "Saxon", "Manowar", "Accept", "Pantera", "Rainbow", "Mercyful Fate", "Rammstein", "Sepultura", "Lordi"],
   ["Em Birmingham, cidade industrial e operária, o Black Sabbath criou um rock que soava como as fábricas onde seus integrantes trabalharam. Tony Iommi perdeu as pontas de dedos em uma prensa e afinou a guitarra para baixo, e o acidente virou um traço de todo o gênero.",
    "Afinação grave, trítono, power chords, palhetada precisa, bateria de bumbo duplo, vocais operísticos e temas de horror, guerra e mitologia.",

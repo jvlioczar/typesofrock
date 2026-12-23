@@ -7,6 +7,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import genres_1, genres_2, genres_3, genres_4
 from genres_3 import EXT, CLADES
+from sounds import SOUNDS, VOL
 from content import CONCEPTS, TIERS, DECADES, UI, PRIVACY
 from bands_extra import EXTRA, BRAZIL_PT
 from kinds import kind, GENRE, FUSION
@@ -17,6 +18,7 @@ CF_SNIPPET = f'''<!-- Cloudflare Web Analytics --><script defer src='https://sta
 LISTS = json.load(open(os.path.join(HERE, "lists.json"), encoding="utf8"))
 GENRES = genres_1.GENRES + genres_2.GENRES + genres_3.GENRES + genres_4.GENRES
 BY = {g["id"]: g for g in GENRES}
+assert set(SOUNDS) == set(BY), set(SOUNDS) ^ set(BY)
 for gid, extra in genres_4.ADD_PARENTS.items():
     BY[gid]["parents"] += extra
 SHORT = {"rnb": "R&B", "beat": "Beat", "nwobhm": "NWOBHM", "brazilian-rock": "BRock", "arena-rock": "Arena Rock",
@@ -214,9 +216,9 @@ class Page:
 <main id="main">
 {body}
 </main>
-{t.get('promo', '')}
 <footer><div class="wrap"><span>© {BUILT[:4]} BiblioVerse · {e(t['footer'])}</span><span><a href="{self.href(depth, p['about'])}">{e(t['nav']['about'])}</a> · <a href="{self.href(depth, p['about'])}#privacy">{e(PRIVACY[lang]['h'])}</a> · <a href="https://biblioverse.org">BiblioVerse</a></span></div></footer>
 <script src="{assets}assets/data-{lang}.js"></script>
+<script src="{assets}assets/sounds.js"></script>
 <script src="{assets}assets/rock.js"></script>
 {CF_SNIPPET}
 </body>
@@ -230,7 +232,7 @@ class Page:
 
 
 URLS = []
-BUILT = "2026-10-31"
+BUILT = "2026-12-24"
 TOTAL_ARTISTS = len(ARTIST)
 TOTAL_SONGS = sum(len(v) for v in LISTS["decades"].values())
 
@@ -457,13 +459,19 @@ def data_js(lang):
         dir=PATHS[lang]["dir"], t=t["js"],
         clades=[dict(id=c) for c in CLADE_IDS], cladeColor={c: CLADES[c][2] for c in CLADE_IDS},
         genres=[dict(id=g["id"], name=g["name"][lang], short=SHORT.get(g["id"], g["name"][lang]), year=g["year"], clade=g["clade"], parents=g["parents"], children=g["children"],
-                     place=g["place"][lang], kind=t["kinds"][g["kind"]], kindLine=kind_line(g, lang), blurb=g["text"][lang][1], genome=g["genome"], sound=g["sound"], artists=g["artists"]) for g in GENRES])
+                     place=g["place"][lang], kind=t["kinds"][g["kind"]], kindLine=kind_line(g, lang), blurb=g["text"][lang][1], genome=g["genome"], artists=g["artists"]) for g in GENRES])
     payload["t"]["traits"] = t["traits"]
     payload["t"]["genome"] = t["genome"]
     js = "window.ROCK=" + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
     js += "window.ROCK.base=(function(){var p=location.pathname,d=window.ROCK.dir;return p.indexOf('/'+d+'/')>=0?'../':'';})();\n"
     with open(os.path.join(ROOT, "assets", f"data-{lang}.js"), "w", encoding="utf8", newline="\n") as f:
         f.write(js)
+
+
+def sounds_js():
+    out = {k: dict(v, vol=VOL.get(k, 1)) for k, v in SOUNDS.items()}
+    with open(os.path.join(ROOT, "assets", "sounds.js"), "w", encoding="utf8", newline="\n") as f:
+        f.write("window.ROCK_SOUNDS=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
 
 def stub(rel, target):
@@ -491,6 +499,7 @@ def redirects():
 
 
 def main():
+    sounds_js()
     for d in ["generos", "genres", "en", "pt"]:
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     for f in os.listdir(ROOT):

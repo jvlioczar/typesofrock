@@ -78,28 +78,19 @@ DECADES = {
     "2020": dict(pt="A árvore continua crescendo, com novos nomes e velhos genes.", en="The tree keeps growing, with new names and old genes."),
 }
 
-PROMO = """<aside class="promo" id="promo" aria-label="Anúncio: aulas de música" hidden>
-<button class="promo-x" type="button" aria-label="Fechar anúncio">×</button>
-<div class="promo-txt"><span class="mono">Anúncio · Aulas de música</span>
-<h2>Do primeiro acorde à teoria musical</h2>
-<p>Aprenda guitarra e entenda como a música funciona com <b>Luciano Carlos Cunha</b>. Aulas online ou presenciais em Florianópolis.</p></div>
-<div class="promo-acts"><a class="btn pri" href="https://wa.me/5548998578996" target="_blank" rel="noopener">WhatsApp: (48) 99857-8996</a>
-<a class="btn" href="mailto:lucianocarloscunha@gmail.com">lucianocarloscunha@gmail.com</a>
-<a class="btn" href="https://lucianocarloscunha.com/contato" target="_blank" rel="noopener">Ver o site</a></div>
-</aside>"""
 
 
 PRIVACY = dict(
-    pt=dict(h="Política de privacidade", lead="Em resumo: o Tipos de Rock não tem cadastro nem cookies próprios; só conta visitas de forma agregada, sem identificar ninguém.", contact="Dúvidas? Fale com a BiblioVerse no", updated="Atualizada em 31 de outubro de 2026.", items=[
+    pt=dict(h="Política de privacidade", lead="Em resumo: o Tipos de Rock não tem cadastro nem cookies próprios; só conta visitas de forma agregada, sem identificar ninguém.", contact="Dúvidas? Fale com a BiblioVerse no", updated="Atualizada em 24 de dezembro de 2026.", items=[
         ("O que não fazemos", "O site não tem cadastro, formulários, cookies próprios nem rastreamento de anúncios. Não pedimos nem guardamos dados pessoais."),
-        ("O que fica no seu aparelho", "O navegador guarda uma única marcação, para o anúncio de aulas aparecer só no primeiro acesso. Ela não contém dados pessoais, não é enviada a ninguém e some quando você limpa os dados do navegador. Os esboços sonoros e as contas do Laboratório são feitos no seu próprio navegador, sem enviar nada."),
+        ("O que fica no seu aparelho", "O site não guarda nada no seu navegador. Os esboços sonoros e as contas do Laboratório são feitos no seu próprio navegador, sem enviar nada."),
         ("Serviços envolvidos", "Para carregar as páginas, o navegador se conecta ao GitHub Pages (hospedagem), ao Google Fonts (fontes) e ao biblioverse.org (barra da BiblioVerse no topo). Esses serviços recebem os dados técnicos comuns de qualquer visita, como o endereço IP, e seguem as próprias políticas de privacidade."),
-        ("Links externos e anúncio", "Os links de artistas e músicas abrem uma busca no YouTube. O anúncio leva ao WhatsApp, ao e-mail ou ao site de Luciano Carlos Cunha, e o site não fica sabendo se você clicou. O que você enviar por esses canais é tratado por quem os opera, conforme as regras deles."),
+        ("Links externos", "Os links de artistas e músicas abrem uma busca no YouTube, que segue as regras do próprio YouTube. O site não fica sabendo se você clicou."),
         ("Seus direitos", "Como não mantemos dados pessoais, não há registro seu para consultar, corrigir ou apagar aqui. Quem está no Brasil tem os direitos previstos na LGPD e pode exercê-los diretamente junto aos serviços citados acima."),
     ], cf=("Contagem de visitas", '<p>Para saber quantas pessoas visitam o site e quais páginas leem, usamos o Cloudflare Web Analytics. Ele não grava cookies, não guarda nada no seu aparelho e não segue você por outros sites: só conta as visualizações de página, com dados como o país, o aparelho e a página de onde você veio. Nós só vemos os totais, nunca quem você é. A Cloudflare trata esses dados segundo a <a href="https://www.cloudflare.com/pt-br/privacypolicy/" target="_blank" rel="noopener">política de privacidade dela</a>.</p>')),
-    en=dict(h="Privacy policy", lead="In short: Types of Rock has no sign-ups or first-party cookies; it only counts visits in aggregate, without identifying anyone.", contact="Questions? Reach BiblioVerse on", updated="Last updated October 31, 2026.", items=[
+    en=dict(h="Privacy policy", lead="In short: Types of Rock has no sign-ups or first-party cookies; it only counts visits in aggregate, without identifying anyone.", contact="Questions? Reach BiblioVerse on", updated="Last updated December 24, 2026.", items=[
         ("What we don't do", "The site has no sign-ups, forms, first-party cookies or ad tracking. We neither request nor keep personal data."),
-        ("What stays on your device", "The English version stores nothing in your browser. The sound sketches and the Lab's math run in your own browser and send nothing."),
+        ("What stays on your device", "The site stores nothing in your browser. The sound sketches and the Lab's math run in your own browser and send nothing."),
         ("Services involved", "To load the pages, your browser connects to GitHub Pages (hosting), Google Fonts (fonts) and biblioverse.org (the BiblioVerse bar at the top). These services receive the usual technical data of any visit, such as your IP address, and follow their own privacy policies."),
         ("External links", "Artist and song links open a YouTube search, which follows YouTube's own rules. The site doesn't know whether you clicked."),
         ("Your rights", "Since we keep no personal data, there is no record of you here to access, correct or delete. You can exercise your data rights directly with the services named above."),
@@ -112,7 +103,7 @@ TRAITS_EN = ["Distortion", "Speed", "Weight", "Virtuosity", "Melody", "Darkness"
 
 UI = {
     "pt": dict(
-        html="pt-BR", locale="pt_BR", promo=PROMO,
+        html="pt-BR", locale="pt_BR",
         kinds=dict(genre="Gênero", sub="Subgênero", fusion="Crossover / fusão"), kindsPl=dict(genre="Gêneros", sub="Subgêneros", fusion="Crossovers / fusões"),
         kindLabel="Tipo", allKinds="Todos os tipos", kindRoot="Gênero de raiz, anterior ao rock", subOf="Subgênero de {p}", fusionOf="Crossover / fusão de {p}", **{"and": " e "},
         kindsH="Gênero, subgênero ou fusão", kindsP="Cada ficha diz que tipo de ramo o gênero é. A classificação é editorial: os limites entre os três são discutidos, e a mesma música pode ser descrita de mais de um jeito.",
@@ -141,7 +132,7 @@ UI = {
         genreSearch="Buscar por gênero ou artista", sortBy="Ordenar", sortYear="Por ano", sortName="Por nome", sortKids="Mais descendentes",
         rootLine="Raiz da árvore: anterior ao próprio rock.", born="Surgimento", habitat="Habitat", clade="Clado", ext="Genes de fora do rock",
         ctxTag="O ambiente", ctx="Contexto", sndTag="O fenótipo", snd="Sonoridade", difTag="A mutação", dif="O que o diferencia",
-        listen="Ouvir o esboço", synthNote="O esboço é sintetizado na hora a partir do andamento, do padrão rítmico e do genoma. Não é gravação de nenhuma banda, só uma caricatura do DNA do gênero. Os valores do genoma são uma estimativa editorial.",
+        listen="Ouvir o esboço", synthNote="O esboço é sintetizado na hora a partir da base do gênero: andamento, compasso, bateria, baixo, harmonia e instrumentos típicos. Não é gravação nem trecho de música de nenhuma banda. Os valores do genoma são uma estimativa editorial.",
         family="Árvore genealógica", parents="Pais", children="Filhos", similar="Parentes próximos", seeTree="Ver na árvore", compareBtn="Comparar no laboratório",
         greatsH="Os maiores do {n}", genreSongs="Canções icônicas", genreSongsP="Uma seleção da nossa lista de rocks icônicos com artistas deste gênero. O link abre uma busca no YouTube.",
         genreDesc="{n} ({y}): contexto, som, genealogia e maiores nomes, como {a}. Na árvore evolutiva do rock.", genreTitle="{n}: história, som e maiores nomes", ogAlt="Tipos de Rock: a árvore evolutiva do rock", ogGenreAlt="{n} no Tipos de Rock: genoma sonoro do gênero",
@@ -167,7 +158,7 @@ UI = {
                ("A genealogia", "Pais e filhos indicam influência direta e são escolhas editoriais baseadas na história mais aceita de cada gênero. A linha cheia marca o principal ancestral e as tracejadas mostram os outros. As datas apontam a primeira formação reconhecível do gênero e são aproximadas."),
                ("O genoma sonoro", "Os oito traços vão de 0 a 10 e são estimativas editoriais, não medições acústicas. Servem para comparar gêneros, não para decretar nada."),
                ("As listas", "A ordem segue a popularidade e a relevância de cada artista no gênero, e os nomes em destaque formam o núcleo da lista. Um artista pode aparecer em vários gêneros, e alguns casos de fronteira entram por sua ligação com a cena. Os links abrem uma busca no YouTube."),
-               ("Os esboços sonoros", "Os botões de ouvir geram um loop sintetizado no navegador. Não há gravações no site, e o resultado é uma caricatura didática do andamento, do ritmo e da distorção.")],
+               ("Os esboços sonoros", "Os botões de ouvir geram um loop sintetizado no navegador. Não há gravações no site, e cada gênero tem a própria base, com andamento, compasso, bateria, baixo, harmonia e instrumentos típicos. O resultado é um esboço didático, não um trecho de música existente.")],
         js=dict(none="Nenhum nesta árvore", stop="Parar", species="espécies", species1="espécie", evolve="Evoluir", pause="Pausar", close="Fechar", parents="Pais", children="Filhos", greats="Os maiores", open="Ficha completa", listen="Ouvir o esboço",
                 steps="passos na árvore", simil="similaridade sonora", route="Caminho evolutivo", mrca="Ancestrais em comum", noMrca="Nenhum ancestral em comum: são duas raízes.", shared="Artistas nas duas listas", noShared="Nenhum artista em comum.", nearest="Sua espécie é", then="Parentes mais próximos do seu som"),
     ),
@@ -201,7 +192,7 @@ UI = {
         genreSearch="Search by genre or artist", sortBy="Sort", sortYear="By year", sortName="By name", sortKids="Most descendants",
         rootLine="Root of the tree: older than rock itself.", born="Emerged", habitat="Habitat", clade="Clade", ext="Genes from outside rock",
         ctxTag="The environment", ctx="Context", sndTag="The phenotype", snd="Sound", difTag="The mutation", dif="What sets it apart",
-        listen="Hear the sketch", synthNote="The sketch is synthesized on the spot from tempo, rhythm pattern and genome. It is no band's recording, only a caricature of the genre's DNA. Genome values are editorial estimates.",
+        listen="Hear the sketch", synthNote="The sketch is synthesized on the spot from the genre's foundation: tempo, meter, drums, bass, harmony and typical instruments. It is no band's recording and quotes no existing song. Genome values are editorial estimates.",
         family="Family tree", parents="Parents", children="Children", similar="Close relatives", seeTree="See on the tree", compareBtn="Compare in the lab",
         greatsH="The greatest of {n}", genreSongs="Iconic songs", genreSongsP="A selection from our list of iconic rock songs by artists in this genre. The link opens a YouTube search.",
         genreDesc="{n} ({y}): context, sound, genealogy and greatest names, like {a}. On the evolutionary tree of rock.", genreTitle="{n}: history, sound and greatest artists", ogAlt="Types of Rock: the evolutionary tree of rock", ogGenreAlt="{n} on Types of Rock: the genre's sonic genome",
@@ -227,7 +218,7 @@ UI = {
                ("The genealogy", "Parents and children indicate direct influence and are editorial choices based on each genre's most accepted history. The solid line marks the main ancestor and the dashed ones show the others. Dates point to the first recognizable form of the genre and are approximate."),
                ("The sonic genome", "The eight traits run from 0 to 10 and are editorial estimates, not acoustic measurements. They are for comparing genres, not for decreeing anything."),
                ("The lists", "The order follows each artist's popularity and relevance in the genre, and the highlighted names form the core of the list. An artist can appear in several genres, and some border cases are included for their link to the scene. Links open a YouTube search."),
-               ("The sound sketches", "The listen buttons generate a synthesized loop in your browser. There are no recordings on the site, and the result is a teaching caricature of tempo, rhythm and distortion.")],
+               ("The sound sketches", "The listen buttons generate a synthesized loop in your browser. There are no recordings on the site, and each genre has its own foundation of tempo, meter, drums, bass, harmony and typical instruments. The result is a teaching sketch, not an excerpt from an existing song.")],
         js=dict(none="None on this tree", stop="Stop", species="species", species1="species", evolve="Evolve", pause="Pause", close="Close", parents="Parents", children="Children", greats="The greatest", open="Full sheet", listen="Hear the sketch",
                 steps="steps on the tree", simil="sonic similarity", route="Evolutionary route", mrca="Common ancestors", noMrca="No common ancestor: these are two roots.", shared="Artists on both lists", noShared="No artists in common.", nearest="Your species is", then="Closest relatives of your sound"),
     ),

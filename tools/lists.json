@@ -1,13 +1,12 @@
 {
 "genres": {
 "rockabilly": {
-"top": 10,
+"top": 9,
 "names": [
 "Elvis Presley",
 "Johnny Cash",
 "Chuck Berry",
 "Buddy Holly",
-"Dean Martin",
 "Little Richard",
 "Roy Orbison",
 "Jerry Lee Lewis",
@@ -17,7 +16,6 @@
 "Carl Perkins",
 "Bobby Darin",
 "Gene Vincent",
-"The Platters",
 "Eddie Cochran",
 "Wanda Jackson",
 "Johnny Burnette",
@@ -543,7 +541,7 @@
 ]
 },
 "pop-punk": {
-"top": 11,
+"top": 10,
 "names": [
 "Paramore",
 "Avril Lavigne",
@@ -554,7 +552,6 @@
 "The Offspring",
 "Fall Out Boy",
 "Simple Plan",
-"Charli XCX",
 "Panic! at the Disco",
 "Good Charlotte",
 "5 Seconds of Summer",
@@ -739,7 +736,6 @@
 "As Blood Runs Black",
 "Attila",
 "Emmure",
-"Raunchy",
 "Veil of Maya",
 "Rings of Saturn",
 "Winds of Plague",
@@ -757,11 +753,13 @@
 "Slaughter to Prevail",
 "Oceano",
 "Knocked Loose",
-"Paleface Swiss"
+"Paleface Swiss",
+"Lorna Shore",
+"Antagony"
 ]
 },
 "djent": {
-"top": 14,
+"top": 12,
 "names": [
 "Meshuggah",
 "Jinjer",
@@ -769,9 +767,7 @@
 "Periphery",
 "After the Burial",
 "Born of Osiris",
-"Eternal Tears of Sorrow",
 "Tesseract",
-"Lorna Shore",
 "Northlane",
 "Spiritbox",
 "Veil of Maya",
@@ -827,7 +823,6 @@
 "Tad",
 "Skin Yard",
 "Candlebox",
-"Cássia Eller",
 "Veruca Salt",
 "Malfunkshun",
 "7 Year Bitch",
@@ -1020,14 +1015,14 @@
 "Jackie Brenston"
 ],
 [
-1952,
-"Rock Around The Clock",
-"Bill Haley & His Comets"
+1954,
+"Shake, Rattle and Roll",
+"Big Joe Turner"
 ],
 [
 1954,
-"Shake, Rattle and Roll",
-"Jesse Stone"
+"Rock Around The Clock",
+"Bill Haley & His Comets"
 ],
 [
 1955,
@@ -1048,6 +1043,11 @@
 1955,
 "Pretty Thing",
 "Bo Diddley"
+],
+[
+1955,
+"Only You (And You Alone)",
+"The Platters"
 ],
 [
 1956,
@@ -1195,6 +1195,11 @@
 "Link Wray & His Ray Men"
 ],
 [
+1958,
+"La Bamba",
+"Ritchie Valens"
+],
+[
 1959,
 "What’d I Say",
 "Ray Charles"
@@ -1226,18 +1231,8 @@
 ],
 [
 1959,
-"La Bamba",
-"Ritchie Valens"
-],
-[
-1959,
 "Dream Lover",
 "Bobby Darin"
-],
-[
-1959,
-"Only You (And You Alone)",
-"The Platters"
 ],
 [
 1959,
@@ -1288,7 +1283,7 @@
 ],
 [
 1962,
-"The Locomotion",
+"The Loco-Motion",
 "Little Eva"
 ],
 [
@@ -1433,7 +1428,7 @@
 ],
 [
 1965,
-"Help",
+"Help!",
 "The Beatles"
 ],
 [
@@ -1450,11 +1445,6 @@
 1965,
 "Turn! Turn! Turn! (To Everything There Is a Season)",
 "The Byrds"
-],
-[
-1965,
-"Monday, Monday",
-"The Mamas & the Papas"
 ],
 [
 1965,
@@ -1510,6 +1500,11 @@
 1966,
 "For What It’s Worth (Stop, Hey What’s That Sound)",
 "Buffalo Springfield"
+],
+[
+1966,
+"Monday, Monday",
+"The Mamas & the Papas"
 ],
 [
 1967,
@@ -1573,11 +1568,6 @@
 ],
 [
 1967,
-"All Along the Watchtower",
-"Jimi Hendrix"
-],
-[
-1967,
 "Sunshine of Your Love",
 "Cream"
 ],
@@ -1608,11 +1598,6 @@
 ],
 [
 1968,
-"Suspicious Minds",
-"Elvis Presley"
-],
-[
-1968,
 "Mrs. Robinson",
 "Simon & Garfunkel"
 ],
@@ -1635,6 +1620,11 @@
 1968,
 "Piece of My Heart",
 "Big Brother & The Holding Company"
+],
+[
+1968,
+"All Along the Watchtower",
+"Jimi Hendrix"
 ],
 [
 1969,
@@ -1678,7 +1668,7 @@
 ],
 [
 1969,
-"Heartbraker",
+"Heartbreaker",
 "Led Zeppelin"
 ],
 [
@@ -1700,6 +1690,11 @@
 1969,
 "Proud Mary",
 "Creedence Clearwater Revival"
+],
+[
+1969,
+"Suspicious Minds",
+"Elvis Presley"
 ]
 ],
 "70": [
@@ -1760,18 +1755,8 @@
 ],
 [
 1970,
-"Without You",
-"Nilsson"
-],
-[
-1970,
 "Layla",
 "Derek And The Dominos"
-],
-[
-1970,
-"Cry Baby",
-"Janis Joplin"
 ],
 [
 1971,
@@ -1847,6 +1832,16 @@
 1971,
 "American Pie",
 "Don McLean"
+],
+[
+1971,
+"Without You",
+"Nilsson"
+],
+[
+1971,
+"Cry Baby",
+"Janis Joplin"
 ],
 [
 1972,
@@ -1965,11 +1960,6 @@
 ],
 [
 1974,
-"Kashmir",
-"Led Zeppelin"
-],
-[
-1974,
 "Sweet Home Alabama",
 "Lynyrd Skynyrd"
 ],
@@ -1991,7 +1981,7 @@
 [
 1975,
 "Fame",
-"Starman"
+"David Bowie"
 ],
 [
 1975,
@@ -2012,6 +2002,11 @@
 1975,
 "Wish You Were Here",
 "Pink Floyd"
+],
+[
+1975,
+"Kashmir",
+"Led Zeppelin"
 ],
 [
 1976,
@@ -2042,6 +2037,11 @@
 1976,
 "Blitzkrieg Bop",
 "Ramones"
+],
+[
+1976,
+"Anarchy in the U.K.",
+"Sex Pistols"
 ],
 [
 1977,
@@ -2095,11 +2095,6 @@
 ],
 [
 1977,
-"Anarchy in the U.K.",
-"Sex Pistols"
-],
-[
-1977,
 "Heroes",
 "David Bowie"
 ],
@@ -2144,7 +2139,7 @@
 "Patti Smith"
 ],
 [
-1979,
+1978,
 "Stumblin’ In",
 "Chris Norman; Suzi Quatro"
 ],
@@ -2547,7 +2542,7 @@
 ],
 [
 1985,
-"Walf of Life",
+"Walk of Life",
 "Dire Straits"
 ],
 [
@@ -2776,13 +2771,13 @@
 "Tracy Chapman"
 ],
 [
-1989,
-"Patience",
+1988,
+"Used to Love Her",
 "Guns N’ Roses"
 ],
 [
 1989,
-"Used to Love Her",
+"Patience",
 "Guns N’ Roses"
 ],
 [
@@ -3443,6 +3438,16 @@
 "Sixpence None The Richer"
 ],
 [
+1998,
+"Turn the Page",
+"Metallica"
+],
+[
+1998,
+"Pretty Fly (For A White Guy)",
+"The Offspring"
+],
+[
 1999,
 "Every Morning",
 "Sugar Ray"
@@ -3499,22 +3504,12 @@
 ],
 [
 1999,
-"Turn the Page",
-"Metallica"
-],
-[
-1999,
 "The Kids Aren’t Alright",
 "The Offspring"
 ],
 [
 1999,
 "Why Don’t You Get a Job?",
-"The Offspring"
-],
-[
-1999,
-"Pretty Fly (For A White Guy)",
 "The Offspring"
 ],
 [
@@ -3621,13 +3616,13 @@
 ],
 [
 2000,
-"Hey Ya!",
-"Outkast"
+"Hemorrhage (In My Hands)",
+"Fuel"
 ],
 [
 2000,
-"Hemorrhage (In My Hands)",
-"Fuel"
+"One Step Closer",
+"Linkin Park"
 ],
 [
 2001,
@@ -3637,11 +3632,6 @@
 [
 2001,
 "In the End",
-"Linkin Park"
-],
-[
-2001,
-"One Step Closer",
 "Linkin Park"
 ],
 [
@@ -3782,12 +3772,12 @@
 [
 2002,
 "The Anthem",
-"Good Chalotte"
+"Good Charlotte"
 ],
 [
 2002,
 "Lifestyles of the Rich and Famous",
-"Good Chalotte"
+"Good Charlotte"
 ],
 [
 2002,
@@ -3798,11 +3788,6 @@
 2002,
 "Still Waiting",
 "Sum 41"
-],
-[
-2002,
-"I Hate Everything About You",
-"Three Days Grace"
 ],
 [
 2002,
@@ -3995,6 +3980,16 @@
 "The Darkness"
 ],
 [
+2003,
+"Hey Ya!",
+"Outkast"
+],
+[
+2003,
+"I Hate Everything About You",
+"Three Days Grace"
+],
+[
 2004,
 "Since U Been Gone",
 "Kelly Clarkson"
@@ -4082,7 +4077,7 @@
 [
 2004,
 "Helicopter",
-"Block Party"
+"Bloc Party"
 ],
 [
 2004,
@@ -4202,17 +4197,12 @@
 [
 2005,
 "Banquet",
-"Block Party"
+"Bloc Party"
 ],
 [
 2005,
 "Dance, Dance",
 "Fall Out Boy"
-],
-[
-2005,
-"Miss Murder",
-"AFI"
 ],
 [
 2005,
@@ -4306,11 +4296,6 @@
 ],
 [
 2006,
-"Welcome to the Black Parade",
-"My Chemical Romance"
-],
-[
-2006,
 "MakeDamnSure",
 "Taking Back Sunday"
 ],
@@ -4347,12 +4332,12 @@
 [
 2006,
 "From Yesterday",
-"Thirdy Seconds To Mars"
+"Thirty Seconds to Mars"
 ],
 [
 2006,
 "The Kill",
-"Thirdy Seconds To Mars"
+"Thirty Seconds to Mars"
 ],
 [
 2006,
@@ -4391,8 +4376,8 @@
 ],
 [
 2006,
-"Paralyzer",
-"Finger Eleven"
+"Miss Murder",
+"AFI"
 ],
 [
 2007,
@@ -4480,6 +4465,16 @@
 "Flyleaf"
 ],
 [
+2007,
+"Paralyzer",
+"Finger Eleven"
+],
+[
+2007,
+"Long Road To Ruin",
+"Foo Fighters"
+],
+[
 2008,
 "Second Chance",
 "Shinedown"
@@ -4521,11 +4516,6 @@
 ],
 [
 2008,
-"Long Road To Ruin",
-"Foo Fighters"
-],
-[
-2008,
 "You’re Gonna Go Far, Kid",
 "The Offspring"
 ],
@@ -4543,6 +4533,16 @@
 2008,
 "Inside the Fire",
 "Disturbed"
+],
+[
+2008,
+"Cyanide",
+"Metallica"
+],
+[
+2008,
+"Still Counting",
+"Volbeat"
 ],
 [
 2009,
@@ -4576,18 +4576,13 @@
 ],
 [
 2009,
-"Cyanide",
-"Metallica"
-],
-[
-2009,
 "Savior",
 "Rise Against"
 ],
 [
 2009,
 "Kings and Queens",
-"Thirdy Seconds To Mars"
+"Thirty Seconds to Mars"
 ],
 [
 2009,
@@ -4649,7 +4644,7 @@
 [
 2010,
 "This Is War",
-"Thirdy Seconds To Mars"
+"Thirty Seconds to Mars"
 ],
 [
 2010,
@@ -4723,11 +4718,6 @@
 ],
 [
 2011,
-"Let Her Go",
-"Passenger"
-],
-[
-2011,
 "Little Talks",
 "Of Monsters and Men"
 ],
@@ -4750,6 +4740,11 @@
 2011,
 "The Sound of Winter",
 "Bush"
+],
+[
+2011,
+"You Only Live Once",
+"Suicide Silence"
 ],
 [
 2012,
@@ -4823,8 +4818,13 @@
 ],
 [
 2012,
-"You Only Live Once",
-"Suicide Silence"
+"Let Her Go",
+"Passenger"
+],
+[
+2012,
+"R U Mine?",
+"Arctic Monkeys"
 ],
 [
 2013,
@@ -4844,11 +4844,6 @@
 [
 2013,
 "Do I Wanna Know?",
-"Arctic Monkeys"
-],
-[
-2013,
-"R U Mine?",
 "Arctic Monkeys"
 ],
 [
@@ -4973,11 +4968,6 @@
 ],
 [
 2015,
-"Ophelia",
-"The Lumineers"
-],
-[
-2015,
 "First",
 "Cold War Kids"
 ],
@@ -5013,11 +5003,6 @@
 ],
 [
 2016,
-"Still Counting",
-"Volbeat"
-],
-[
-2016,
 "Dark Necessities",
 "Red Hot Chili Peppers"
 ],
@@ -5030,6 +5015,16 @@
 2016,
 "Paranoia",
 "A Day To Remember"
+],
+[
+2016,
+"Ophelia",
+"The Lumineers"
+],
+[
+2016,
+"Heathens",
+"Twenty One Pilots"
 ],
 [
 2017,
@@ -5065,11 +5060,6 @@
 2017,
 "Whatever It Takes",
 "Imagine Dragons"
-],
-[
-2017,
-"Heathens",
-"Twenty One Pilots"
 ],
 [
 2017,
@@ -5117,11 +5107,6 @@
 "John Mayer"
 ],
 [
-2018,
-"Come & Go",
-"Juice WRLD; Marshmello"
-],
-[
 2019,
 "Sucker",
 "Jonas Brothers"
@@ -5155,6 +5140,11 @@
 2019,
 "Watermelon Sugar",
 "Harry Styles"
+],
+[
+2019,
+"Borderline",
+"Tame Impala"
 ]
 ],
 "2020": [
@@ -5165,28 +5155,8 @@
 ],
 [
 2020,
-"Good 4 U",
-"Olivia Rodrigo"
-],
-[
-2020,
-"Brutal",
-"Olivia Rodrigo"
-],
-[
-2020,
-"My Universe",
-"Coldplay; BTS"
-],
-[
-2020,
 "Cardigan",
 "Taylor Swift"
-],
-[
-2020,
-"Borderline",
-"Tame Impala"
 ],
 [
 2020,
@@ -5262,6 +5232,21 @@
 2021,
 "I Wanna Be Your Slave",
 "Måneskin"
+],
+[
+2021,
+"Good 4 U",
+"Olivia Rodrigo"
+],
+[
+2021,
+"Brutal",
+"Olivia Rodrigo"
+],
+[
+2021,
+"My Universe",
+"Coldplay; BTS"
 ],
 [
 2022,
@@ -5344,19 +5329,29 @@
 "Linkin Park"
 ],
 [
-2025,
+2024,
 "Mayday",
 "Three Days Grace"
+],
+[
+2024,
+"Heavy Is the Crown",
+"Linkin Park"
+],
+[
+2024,
+"Back to Friends",
+"Sombr"
+],
+[
+2024,
+"The Line",
+"Twenty One Pilots"
 ],
 [
 2025,
 "Even If It Kills Me",
 "Papa Roach"
-],
-[
-2025,
-"Heavy Is the Crown",
-"Linkin Park"
 ],
 [
 2025,
@@ -5410,16 +5405,6 @@
 ],
 [
 2025,
-"The Line",
-"Twenty One Pilots"
-],
-[
-2025,
-"Back to Friends",
-"Sombr"
-],
-[
-2025,
 "Undressed",
 "Sombr"
 ],
@@ -5454,6 +5439,21 @@
 "Yellowcard"
 ],
 [
+2025,
+"Dracula",
+"Tame Impala"
+],
+[
+2025,
+"Zombie",
+"Yungblud"
+],
+[
+2025,
+"End of You",
+"Poppy, Amy Lee and Courtney LaPlante"
+],
+[
 2026,
 "The Great Divide",
 "Noah Kahan"
@@ -5467,11 +5467,6 @@
 2026,
 "The Cure",
 "Olivia Rodrigo"
-],
-[
-2026,
-"Dracula",
-"Tame Impala"
 ],
 [
 2026,
@@ -5547,16 +5542,6 @@
 2026,
 "Drag Path",
 "Twenty One Pilots"
-],
-[
-2026,
-"Zombie",
-"Yungblud"
-],
-[
-2026,
-"End of You",
-"Poppy, Amy Lee and Courtney LaPlante"
 ],
 [
 2026,
