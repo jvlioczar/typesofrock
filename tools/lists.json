@@ -268,7 +268,6 @@
 "Cinderella",
 "Mott the Hoople",
 "L.A. Guns",
-"Gary Glitter",
 "Sparks",
 "Ratt",
 "Extreme",
@@ -716,14 +715,13 @@
 ]
 },
 "deathcore": {
-"top": 13,
+"top": 12,
 "names": [
 "Bring Me the Horizon",
 "Suicide Silence",
 "Heaven Shall Burn",
 "The Agonist",
 "Whitechapel",
-"Cryptopsy",
 "Despised Icon",
 "Job for a Cowboy",
 "All Shall Perish",
@@ -839,7 +837,7 @@
 ]
 },
 "post-grunge": {
-"top": 15,
+"top": 14,
 "names": [
 "Foo Fighters",
 "Nickelback",
@@ -853,7 +851,6 @@
 "Seether",
 "The Pretty Reckless",
 "Alter Bridge",
-"Lostprophets",
 "Stone Sour",
 "Staind",
 "Drowning Pool",
@@ -1759,6 +1756,11 @@
 "Derek And The Dominos"
 ],
 [
+1970,
+"Dağlar Dağlar",
+"Barış Manço"
+],
+[
 1971,
 "Me and Bobby McGee",
 "Janis Joplin"
@@ -1974,6 +1976,16 @@
 "Lynyrd Skynyrd"
 ],
 [
+1974,
+"Cemalim",
+"Erkin Koray"
+],
+[
+1974,
+"Namus Belası",
+"Cem Karaca; Moğollar"
+],
+[
 1975,
 "Bohemian Rhapsody",
 "Queen"
@@ -2042,6 +2054,11 @@
 1976,
 "Anarchy in the U.K.",
 "Sex Pistols"
+],
+[
+1976,
+"İnce İnce Bir Kar Yağar",
+"Selda Bağcan"
 ],
 [
 1977,
@@ -2144,6 +2161,21 @@
 "Chris Norman; Suzi Quatro"
 ],
 [
+1978,
+"You & You",
+"DNA"
+],
+[
+1978,
+"Orphans",
+"Teenage Jesus and the Jerks"
+],
+[
+1978,
+"3-E",
+"Mars"
+],
+[
 1979,
 "Hot Stuff",
 "Donna Summer"
@@ -2207,6 +2239,11 @@
 1979,
 "One Way or Another",
 "Blondie"
+],
+[
+1979,
+"Contort Yourself",
+"James Chance and the Contortions"
 ]
 ],
 "80": [
@@ -2456,6 +2493,11 @@
 "Genesis"
 ],
 [
+1983,
+"Institutionalized",
+"Suicidal Tendencies"
+],
+[
 1984,
 "Round and Round",
 "Ratt"
@@ -2536,6 +2578,16 @@
 "Billy Idol"
 ],
 [
+1984,
+"Black Star",
+"Yngwie Malmsteen"
+],
+[
+1984,
+"Far Beyond the Sun",
+"Yngwie Malmsteen"
+],
+[
 1985,
 "Money For Nothing",
 "Dire Straits"
@@ -2579,6 +2631,11 @@
 1985,
 "Running Up That Hill (A Deal With God)",
 "Kate Bush"
+],
+[
+1985,
+"March of the S.O.D.",
+"Stormtroopers of Death"
 ],
 [
 1986,
@@ -2639,6 +2696,11 @@
 1986,
 "Don’t Dream It’s Over",
 "Crowded House"
+],
+[
+1986,
+"We Gotta Know",
+"Cro-Mags"
 ],
 [
 1987,
@@ -2716,6 +2778,11 @@
 "INXS"
 ],
 [
+1987,
+"Speed Metal Symphony",
+"Cacophony"
+],
+[
 1988,
 "Sweet Child O’ Mine",
 "Guns N’ Roses"
@@ -2774,6 +2841,16 @@
 1988,
 "Used to Love Her",
 "Guns N’ Roses"
+],
+[
+1988,
+"Freddie’s Dead",
+"Fishbone"
+],
+[
+1988,
+"Altitudes",
+"Jason Becker"
 ],
 [
 1989,
@@ -2874,6 +2951,11 @@
 1989,
 "Close My Eyes Forever",
 "Lita Ford; Ozzy Osbourne"
+],
+[
+1989,
+"Beneath the Wheel",
+"Dirty Rotten Imbeciles"
 ]
 ],
 "90": [
@@ -3006,6 +3088,16 @@
 1991,
 "Mysterious Ways",
 "U2"
+],
+[
+1991,
+"Jerry Was a Race Car Driver",
+"Primus"
+],
+[
+1991,
+"Therapy",
+"Infectious Grooves"
 ],
 [
 1992,
@@ -3203,6 +3295,16 @@
 "Weezer"
 ],
 [
+1994,
+"Da Lama ao Caos",
+"Chico Science & Nação Zumbi"
+],
+[
+1994,
+"A Cidade",
+"Chico Science & Nação Zumbi"
+],
+[
 1995,
 "When I Come Around",
 "Green Day"
@@ -3301,6 +3403,16 @@
 1996,
 "Ironic",
 "Alanis Morissette"
+],
+[
+1996,
+"Maracatu Atômico",
+"Chico Science & Nação Zumbi"
+],
+[
+1996,
+"Manguetown",
+"Chico Science & Nação Zumbi"
 ],
 [
 1997,
@@ -4061,11 +4173,6 @@
 ],
 [
 2004,
-"Last Summer",
-"Lostprophets"
-],
-[
-2004,
 "Miss Alissa",
 "Eagles of Death Metal"
 ],
@@ -4473,6 +4580,11 @@
 2007,
 "Long Road To Ruin",
 "Foo Fighters"
+],
+[
+2007,
+"Headbanger Face Rip",
+"Municipal Waste"
 ],
 [
 2008,
@@ -5085,6 +5197,11 @@
 2017,
 "Beggin’",
 "Måneskin"
+],
+[
+2017,
+"Executioner’s Tax (Swing of the Axe)",
+"Power Trip"
 ],
 [
 2018,

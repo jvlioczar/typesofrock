@@ -12,6 +12,7 @@ FUSION = {
     "rap-rock", "nu-metal", "alternative-metal", "industrial-metal", "neue-deutsche-harte", "symphonic-metal", "folk-metal",
     "gothic-metal", "post-metal", "sludge-metal", "metalcore", "deathcore", "crust-punk", "psychobilly", "folk-punk", "ska-punk",
     "dance-punk", "synth-pop", "madchester",
+    "crossover-thrash", "funk-metal", "neoclassical-metal", "anatolian-rock", "manguebeat",
 }
 
 

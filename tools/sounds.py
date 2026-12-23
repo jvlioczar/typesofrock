@@ -229,6 +229,22 @@ S("deathcore", 152, "0p 0p 0p 0p", "k xxxxxxxxxxxxxxxx|x..x.x....x...xx; s .X.X.
 S("djent", 128, "0p 0p 0p 0p", "k x..x.x..x.xx.x.; s ........X.......; c x...x...x...x...",
   ["gt 0x/2 - 0x - 0x/2 - 0x - 0x 13x -  0x 12", "db a/2 - a - a/2 - a - a a - a a", "pd*1.2=0011~ 24</16 23/16", "cl*.5~ -/6 31/2 26/4 34/4"], key=30, kit="metal", dr=10, rv=.25, ec=[3, .4, .25])
 
+# ---------- incluídos em dezembro de 2026 ----------
+# 9/8 em 2+2+2+3, com o saz elétrico (cordas em pares) à frente.
+S("anatolian-rock", 132, "0m 0m 10 0m", "k x...x...x...x.....; s ....X...X.......X.; q x.x.x.x.x.x.x.x.x.; j x.......x...x..x..; g ..x.x.....x...x..x",
+  ["tw*1.1~ 12/2 14/2 15/2 14/2 12/2 10/2 12/2 10 8 7/2", "gt*.6=0011 0p/4 0p/4 7p/4 0p/6", "og*.6 C/18", "bs a/4 a/2 c/2 a/4 c/2 b/2 a/2"], b=18, key=40, dr=7, rv=.35, mod=1)
+S("no-wave", 138, "0 0 0 0", "k x..x..x.x..x..x.; s ....X..X....X...; f x.......x.....x.; w ..x..x....x..x..",
+  ["bs*1.2~ 0 0 - 12 0 - 10 - 0 0 - 1 - 0 3/2", "gt*.8=1010~ 1y - -/2 6y/2 -/2 7yl/4 -/4", "sx=0101~ 13 12 18/2 -/2 17 13 19l/4 -/4", "fa*.6=0011~ 0y -/2 0y -/2 1y -/2 0y -/2 6y 0y/3"], key=43, kit="lofi", dr=7, rv=.15)
+S("funk-metal", 106, "0p 0p 0p 3p", "k X..x..x..x.x....; s ....X..o.o..X..o; h x.xxx.xxx.xxx.x.; H ..............x.",
+  ["sl*1.2 0/2 0 12 - 10 12 - 0 0 12 - 3/2 5 6", "gt 0p/2 0x - 0x 0p -/2 3p 0x - 0x 5p/2 6p/2", "wa*.7=0101 Ck Ck - C Ck - C - Ck Ck - C - C Ck -", "vo*.8=0001 C/2 -/2 C/2 -/2 C/4 -/4"], key=40, kit="dry", dr=8, rv=.12)
+S("neoclassical-metal", 160, "0m 5m 7 0m 8 5m 7d 7d", "k xx..xx..xx..xx..; s ....X.......X...; r x...x...x...x...; c X...............",
+  ["ld=11110011 f e d c e d c b d c b a c b a b", "ld=00001100~ 12 15 18 21 24 21 18 15 14 17 20 23 26 23 20 17", "hp*.9 a c d e c d e f d e f e d c b c", "gt*.8 [0p/2 0x 0x]4", "bs a/2 c/2 d/2 c/2 a/2 c/2 b/2 c/2"], key=40, kit="metal", dr=8, rv=.4)
+S("crossover-thrash", 190, "0p 0p 0p 0p", "k x...x.x.x...x.x.|x...x.x.x...x.x.|x.....x.x.xx....|x.....x.x.xx....; s ..X...X...X...X.|..X...X...X...X.|........X.......|........X...X.X.; h x.x.x.x.x.x.x.x.|x.x.x.x.x.x.x.x.|................|................; c X...............|................|X...X...X...X...|X...X...X...X...",
+  ["gt=1100 0x 0x 0x 0x 3p/2 0x 0x 5p/2 0x 0x 1p/2 0p/2", "gt=0011 0p/2 0x 0x -/2 0p/2 1p/2 0x 0x 3p/2 1p/2", "bs=1100 a a a a 3/2 a a 5/2 a a 1/2 a/2", "bs=0011 a/2 a a -/2 a/2 1/2 a a 3/2 1/2", "vo*1.2=0011 12/2 -/2 12/2 -/10"], key=40, kit="dry", dr=9, rv=.1)
+# Baque de maracatu: alfaias no surdo, gonguê no cowbell, caixa e ganzá.
+S("manguebeat", 96, "0p 0p 0p 10p", "k x.....x...x.....; f X..x..X...x.x...; w x.x..x.x.x..x.x.; s oXooXoooXooXooXo; v xoxxxoxxxoxxxoxx; z ................|..............xx",
+  ["gt=0111 0p/3 0x - 0p/2 3p 0x - -/2 5p/2 3p 0p", "sl a/3 a -/2 12 10 a/2 3/2 5 3 a/2", "wa*.7=0101 Ck - Ck C - Ck C - Ck Ck - C - Ck C -", "vo*.7=0011 0 0 - 0 0/2 -/2 0 0 3/2 0/2 -/2"], key=40, kit="big", dr=8, rv=.2, sw=.08)
+
 # Ajuste de volume, medido no navegador com ROCK.renderTest, para todos soarem parecido.
 VOL = {
     "folk": 1.8, "country": 1.08, "blues": 0.73, "rnb": 0.78, "gospel": 1.05, "classical-music": 1.34,
@@ -248,4 +264,6 @@ VOL = {
     "post-rock": 1.04, "nu-metal": 0.87, "post-grunge": 0.8, "britpop": 0.87, "screamo": 0.84, "neue-deutsche-harte": 0.81,
     "melodic-death-metal": 0.72, "slowcore": 1.32, "symphonic-metal": 0.64, "post-punk-revival": 0.79, "deathcore": 0.83, "post-metal": 0.82,
     "djent": 0.81,
+    # Provisório: falta medir no navegador.
+    "crossover-thrash": 0.92, "funk-metal": 0.81, "no-wave": 0.97, "neoclassical-metal": 0.76, "anatolian-rock": 0.61, "manguebeat": 0.85,
 }

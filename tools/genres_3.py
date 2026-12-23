@@ -90,7 +90,7 @@ G("gothic-metal", "Metal Gótico", "Gothic Metal", 1990, "peso", ["doom-metal", 
 G("folk-metal", "Folk Metal", "Folk Metal", 1990, "peso", ["black-metal", "power-metal", "folk"], ["power-metal", "black-metal", "symphonic-metal"], ["viking"],
   "Inglaterra e Escandinávia", "England and Scandinavia",
   [8, 7, 7, 7, 9, 5, 8, 6],
-  ["Skyclad", "Finntroll", "Eluveitie", "Korpiklaani", "Ensiferum", "Turisas", "Moonsorrow", "Tuatha de Danann", "Primordial", "Equilibrium", "Wintersun", "Heilung"],
+  ["Skyclad", "Finntroll", "Eluveitie", "Korpiklaani", "Ensiferum", "Turisas", "Moonsorrow", "Tuatha de Danann", "Primordial", "Equilibrium", "Wintersun"],
   ["Skyclad inaugurou o gênero em 1991, mas ele ganhou corpo nos países nórdicos. É uma resposta local à globalização, com bandas buscando o próprio passado celta, viking ou báltico.",
    "Riffs de metal junto com instrumentos tradicionais como flauta, violino, gaita e sanfona, e vocais às vezes rasgados, às vezes de taberna.",
    "O mesmo tronco em cada país gera uma espécie regional, numa adaptação local. Difere do power metal por essas raízes tradicionais."],
@@ -101,7 +101,7 @@ G("folk-metal", "Folk Metal", "Folk Metal", 1990, "peso", ["black-metal", "power
 G("riot-grrrl", "Riot Grrrl", "Riot Grrrl", 1991, "ruptura", ["punk-rock", "alternative-rock"], ["punk-rock", "grunge", "indie-rock"], [],
   "Olympia e Washington, D.C.", "Olympia and Washington, D.C.",
   [7, 8, 4, 2, 5, 5, 5, 6],
-  ["Bikini Kill", "Sleater-Kinney", "Bratmobile", "L7", "Babes in Toyland", "Hole", "Huggy Bear", "7 Year Bitch", "Heavens to Betsy", "Team Dresch", "The Linda Lindas", "Le Tigre"],
+  ["Bikini Kill", "Sleater-Kinney", "Bratmobile", "L7", "Huggy Bear", "7 Year Bitch", "Heavens to Betsy", "Team Dresch", "The Linda Lindas", "Le Tigre"],
   ["Em Olympia, nos EUA, mulheres cansadas do machismo das cenas punk criaram bandas, fanzines e reuniões. O grito \"girls to the front\" abriu espaço físico para elas nos shows e ligou a terceira onda do feminismo ao punk.",
    "Guitarras cruas, gritos, canções curtas e letras diretas sobre abuso, poder e corpo.",
    "A diferença é ideológica e prática: não uma mutação sonora, mas de comportamento. Mudou quem podia fazer rock, algo que nenhum gene isolado consegue."],
@@ -201,6 +201,7 @@ EXT = {
   "viking": ("Música tradicional nórdica", "Nordic traditional music"),
   "hip-hop": ("Hip-hop", "Hip-hop"),
   "opera": ("Ópera", "Opera"),
+  "turkish": ("Música folclórica turca", "Turkish folk music"), "maracatu": ("Maracatu", "Maracatu"),
 }
 
 CLADES = {
