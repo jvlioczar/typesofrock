@@ -11,6 +11,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--body); overflow-x: hidden; }
+@media screen { body { padding-top: 36px; } } /* lugar da barra da BiblioVerse, mesmo antes de ela carregar */
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.12; margin: 0; letter-spacing: 0; overflow-wrap: break-word; }
 p { margin: 0 0 1em; }
@@ -183,7 +184,7 @@ li.pick { background: color-mix(in srgb, var(--accent) 22%, transparent); outlin
 .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
 table.bands { width: 100%; border-collapse: collapse; font-size: .94rem; min-width: 620px; }
 table.bands th { text-align: left; font: 500 .72rem var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--ink3); padding: 10px 12px; border-bottom: 1px solid var(--line); background: var(--bg2); position: sticky; top: 0; }
-table.bands th button { all: unset; cursor: pointer; } table.bands th button:hover, th[aria-sort] button { color: var(--ink); }
+table.bands th button { all: unset; cursor: pointer; display: inline-flex; align-items: center; min-width: 24px; min-height: 24px; } table.bands th button:hover, th[aria-sort] button { color: var(--ink); }
 table.bands th button:focus-visible { outline: 2px solid var(--accent); }
 table.bands td { padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 table.bands td.n { font-family: var(--mono); font-size: .84rem; color: var(--ink2); }

@@ -164,6 +164,8 @@ class Page:
             graph.append({"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]})
         ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
         full_title = title if title.startswith(t["site"]) else f"{title} · {t['site']}"
+        if len(full_title) > 65 and title != t["site"]:
+            full_title = title  # nomes longos ficam sem o nome do site, para o título caber no resultado de busca
         doc = f"""<!doctype html>
 <html lang="{t['html']}">
 <head>
@@ -486,6 +488,17 @@ def stub(rel, target):
 ''')
 
 
+def llms():
+    """llms.txt: resumo do site e lista das páginas, nas duas línguas, para assistentes e buscadores."""
+    out = [f"# {UI['en']['site']} / {UI['pt']['site']}", "", "> " + UI["en"]["homeDesc"].format(n=len(GENRES)), "> " + UI["pt"]["homeDesc"].format(n=len(GENRES)), ""]
+    for L, head, base in (("en", "English", SITE + "/"), ("pt", "Português", SITE + "/pt/")):
+        t, p = UI[L], PATHS[L]
+        out += [f"## {head}", ""] + [f"- [{t['nav'][k]}]({base}{'' if k == 'home' else p[k]})" for k in ("home", "genres", "evo", "lab", "songs", "bands", "about")] + ["", f"### {t['nav']['genres']}", ""]
+        out += [f"- [{g['name'][L]}]({base}{p['dir']}/{g['id']}.html): {g['year']}, {g['place'][L]}. {kind_line(g, L)}." for g in ORDER] + [""]
+    with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf8", newline="\n") as f:
+        f.write("\n".join(out))
+
+
 def redirects():
     """Endereços usados antes da troca de idiomas: PT ficava na raiz e EN em /en/."""
     pt, en = PATHS["pt"], PATHS["en"]
@@ -512,6 +525,7 @@ def main():
         for i, g in enumerate(ORDER):
             page_genre(pg, g, i)
     redirects()
+    llms()
     # 404, sitemap, robots
     notfound = open(os.path.join(HERE, "404.tpl"), encoding="utf8").read().replace("{CF_SNIPPET}", CF_SNIPPET)
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf8", newline="\n").write(notfound)

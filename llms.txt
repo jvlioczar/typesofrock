@@ -1,0 +1,236 @@
+# Types of Rock / Tipos de Rock
+
+> The theory of evolution applied to rock: 103 genres on an interactive tree, with history, sound, genealogy and the greatest artists of each.
+> A teoria da evolução aplicada ao rock: 103 gêneros em uma árvore interativa, com história, som, genealogia e os maiores artistas de cada um.
+
+## English
+
+- [The Tree](https://typesofrock.biblioverse.org/)
+- [Genres](https://typesofrock.biblioverse.org/genres.html)
+- [Evolution](https://typesofrock.biblioverse.org/evolution.html)
+- [Lab](https://typesofrock.biblioverse.org/lab.html)
+- [Songs](https://typesofrock.biblioverse.org/songs.html)
+- [Bands](https://typesofrock.biblioverse.org/bands.html)
+- [About](https://typesofrock.biblioverse.org/about.html)
+
+### Genres
+
+- [Classical Music](https://typesofrock.biblioverse.org/genres/classical-music.html): 1600, Europe. Root genre, older than rock.
+- [Blues](https://typesofrock.biblioverse.org/genres/blues.html): 1900, Mississippi Delta, USA. Root genre, older than rock.
+- [Gospel](https://typesofrock.biblioverse.org/genres/gospel.html): 1920, Black churches of the US South. Root genre, older than rock.
+- [Country](https://typesofrock.biblioverse.org/genres/country.html): 1922, Appalachia and the US South. Root genre, older than rock.
+- [Folk](https://typesofrock.biblioverse.org/genres/folk.html): 1930, USA and UK. Root genre, older than rock.
+- [Rhythm and Blues](https://typesofrock.biblioverse.org/genres/rnb.html): 1945, Postwar US cities. Root genre, older than rock.
+- [Rock and Roll](https://typesofrock.biblioverse.org/genres/rock-n-roll.html): 1951, Memphis and the US South. Genre.
+- [Rockabilly](https://typesofrock.biblioverse.org/genres/rockabilly.html): 1954, Sun Records, Memphis. Crossover / fusion of Country and Rhythm and Blues.
+- [Surf Rock](https://typesofrock.biblioverse.org/genres/surf.html): 1960, Southern California. Subgenre of Rock and Roll.
+- [Beat / British Invasion](https://typesofrock.biblioverse.org/genres/beat.html): 1962, Liverpool and London. Subgenre of Rock and Roll.
+- [Garage Rock](https://typesofrock.biblioverse.org/genres/garage-rock.html): 1963, American suburbs. Subgenre of Rock and Roll.
+- [Pop Rock](https://typesofrock.biblioverse.org/genres/pop-rock.html): 1963, UK and USA. Genre.
+- [Blues Rock](https://typesofrock.biblioverse.org/genres/blues-rock.html): 1964, London and Chicago. Crossover / fusion of Blues and Beat / British Invasion.
+- [Baroque Pop](https://typesofrock.biblioverse.org/genres/baroque-pop.html): 1965, London and Los Angeles. Crossover / fusion of Beat / British Invasion, Folk Rock and Classical Music.
+- [Folk Rock](https://typesofrock.biblioverse.org/genres/folk-rock.html): 1965, Los Angeles and New York. Crossover / fusion of Folk and Beat / British Invasion.
+- [Anatolian Rock](https://typesofrock.biblioverse.org/genres/anatolian-rock.html): 1965, Turkey. Crossover / fusion of Psychedelic Rock, Rock and Roll, Surf Rock and Turkish folk music.
+- [Psychedelic Rock](https://typesofrock.biblioverse.org/genres/psychedelic-rock.html): 1965, San Francisco and London. Genre.
+- [Art Rock](https://typesofrock.biblioverse.org/genres/art-rock.html): 1967, New York and London. Subgenre of Psychedelic Rock.
+- [Hard Rock](https://typesofrock.biblioverse.org/genres/hard-rock.html): 1967, UK and USA. Genre.
+- [Jazz Rock / Fusion](https://typesofrock.biblioverse.org/genres/jazz-rock.html): 1967, New York and London. Crossover / fusion of Psychedelic Rock, Blues Rock and Jazz.
+- [Proto-Punk](https://typesofrock.biblioverse.org/genres/proto-punk.html): 1967, Detroit and New York. Subgenre of Rock and Roll.
+- [Classic Rock](https://typesofrock.biblioverse.org/genres/classic-rock.html): 1967, UK and USA. Genre.
+- [Space Rock](https://typesofrock.biblioverse.org/genres/space-rock.html): 1967, London. Subgenre of Psychedelic Rock.
+- [Tropicália](https://typesofrock.biblioverse.org/genres/tropicalia.html): 1967, Bahia and São Paulo, Brazil. Crossover / fusion of Psychedelic Rock, Beat / British Invasion and Samba and bossa nova.
+- [Country Rock](https://typesofrock.biblioverse.org/genres/country-rock.html): 1968, Los Angeles. Crossover / fusion of Folk Rock and Country.
+- [Funk Rock](https://typesofrock.biblioverse.org/genres/funk-rock.html): 1968, USA. Crossover / fusion of Psychedelic Rock, Rhythm and Blues and Funk.
+- [Krautrock](https://typesofrock.biblioverse.org/genres/krautrock.html): 1968, West Germany. Subgenre of Psychedelic Rock.
+- [Progressive Rock](https://typesofrock.biblioverse.org/genres/progressive-rock.html): 1968, UK. Genre.
+- [Heavy Metal](https://typesofrock.biblioverse.org/genres/heavy-metal.html): 1969, Birmingham, England. Genre.
+- [Latin Rock](https://typesofrock.biblioverse.org/genres/latin-rock.html): 1969, San Francisco and Latin America. Crossover / fusion of Blues Rock, Psychedelic Rock and Afro-Latin rhythms.
+- [Southern Rock](https://typesofrock.biblioverse.org/genres/southern-rock.html): 1969, US South. Subgenre of Blues.
+- [Soft Rock](https://typesofrock.biblioverse.org/genres/soft-rock.html): 1970, Southern California. Subgenre of Folk.
+- [Glam Rock](https://typesofrock.biblioverse.org/genres/glam-rock.html): 1971, London. Subgenre of Hard Rock.
+- [Pub Rock](https://typesofrock.biblioverse.org/genres/pub-rock.html): 1971, London. Subgenre of Rock and Roll.
+- [Power Pop](https://typesofrock.biblioverse.org/genres/power-pop.html): 1972, USA and UK. Subgenre of Rock and Roll.
+- [Punk Rock](https://typesofrock.biblioverse.org/genres/punk-rock.html): 1974, New York and London. Genre.
+- [Arena Rock / AOR](https://typesofrock.biblioverse.org/genres/arena-rock.html): 1975, USA. Subgenre of Classic Rock.
+- [Heartland Rock](https://typesofrock.biblioverse.org/genres/heartland-rock.html): 1975, US Midwest. Subgenre of Classic Rock.
+- [New Wave](https://typesofrock.biblioverse.org/genres/new-wave.html): 1977, New York and UK. Genre.
+- [New Wave of British Heavy Metal](https://typesofrock.biblioverse.org/genres/nwobhm.html): 1977, Northern and central England. Subgenre of Heavy Metal.
+- [Oi! / Street Punk](https://typesofrock.biblioverse.org/genres/street-punk.html): 1977, East London. Subgenre of Punk Rock.
+- [Post-Punk](https://typesofrock.biblioverse.org/genres/post-punk.html): 1977, Manchester, London and New York. Genre.
+- [Industrial Rock](https://typesofrock.biblioverse.org/genres/industrial.html): 1977, Hull and London, England. Subgenre of Post-Punk.
+- [Doom Metal](https://typesofrock.biblioverse.org/genres/doom-metal.html): 1978, England and Maryland, USA. Subgenre of Heavy Metal.
+- [No Wave](https://typesofrock.biblioverse.org/genres/no-wave.html): 1978, New York. Subgenre of Punk Rock.
+- [Pop-Punk](https://typesofrock.biblioverse.org/genres/pop-punk.html): 1978, England and California. Subgenre of Punk Rock.
+- [Psychobilly](https://typesofrock.biblioverse.org/genres/psychobilly.html): 1978, New York and London. Crossover / fusion of Punk Rock and Rockabilly.
+- [Synth-Pop](https://typesofrock.biblioverse.org/genres/synth-pop.html): 1978, UK, Germany and Japan. Crossover / fusion of New Wave, Krautrock and Electronic music.
+- [Dance-Punk](https://typesofrock.biblioverse.org/genres/dance-punk.html): 1979, New York and Leeds. Crossover / fusion of Post-Punk, New Wave, No Wave and Funk.
+- [Hardcore Punk](https://typesofrock.biblioverse.org/genres/hardcore.html): 1979, California and Washington, D.C.. Subgenre of Punk Rock.
+- [Neo-Psychedelia](https://typesofrock.biblioverse.org/genres/neo-psychedelia.html): 1979, Liverpool and Los Angeles. Subgenre of Psychedelic Rock.
+- [Gothic Rock](https://typesofrock.biblioverse.org/genres/gothic-rock.html): 1979, Northampton and Leeds, England. Subgenre of Post-Punk.
+- [Speed Metal](https://typesofrock.biblioverse.org/genres/speed-metal.html): 1979, England and Germany. Subgenre of Heavy Metal.
+- [Jangle Pop](https://typesofrock.biblioverse.org/genres/jangle-pop.html): 1980, Georgia, USA, and Scotland. Subgenre of Rock and Roll.
+- [Glam Metal](https://typesofrock.biblioverse.org/genres/glam-metal.html): 1981, Sunset Strip, Los Angeles. Subgenre of Hard Rock.
+- [Noise Rock](https://typesofrock.biblioverse.org/genres/noise-rock.html): 1981, New York and Chicago. Subgenre of Post-Punk.
+- [Alternative Rock](https://typesofrock.biblioverse.org/genres/alternative-rock.html): 1981, US college radio. Genre.
+- [Skate Punk](https://typesofrock.biblioverse.org/genres/skate-punk.html): 1981, Southern California. Subgenre of Punk Rock.
+- [Thrash Metal](https://typesofrock.biblioverse.org/genres/thrash-metal.html): 1981, California and New York. Subgenre of Heavy Metal.
+- [Black Metal](https://typesofrock.biblioverse.org/genres/black-metal.html): 1982, England, Sweden and Norway. Subgenre of Heavy Metal.
+- [Folk Punk / Celtic Punk](https://typesofrock.biblioverse.org/genres/folk-punk.html): 1982, London. Crossover / fusion of Punk Rock and Folk.
+- [Brazilian Rock (BRock)](https://typesofrock.biblioverse.org/genres/brazilian-rock.html): 1982, Brasília, Rio and São Paulo. Subgenre of Post-Punk.
+- [Visual Kei / J-Rock](https://typesofrock.biblioverse.org/genres/visual-kei.html): 1982, Tokyo. Subgenre of Hard Rock.
+- [Indie Rock](https://typesofrock.biblioverse.org/genres/indie-rock.html): 1983, UK and USA. Genre.
+- [Crust Punk](https://typesofrock.biblioverse.org/genres/crust-punk.html): 1984, England. Crossover / fusion of Hardcore Punk and Heavy Metal.
+- [Death Metal](https://typesofrock.biblioverse.org/genres/death-metal.html): 1984, Florida and Sweden. Subgenre of Heavy Metal.
+- [Funk Metal](https://typesofrock.biblioverse.org/genres/funk-metal.html): 1984, California. Crossover / fusion of Funk Rock, Heavy Metal, Punk Rock and Hip-hop.
+- [Neoclassical Metal](https://typesofrock.biblioverse.org/genres/neoclassical-metal.html): 1984, Europe and North America. Crossover / fusion of Heavy Metal, Classical Music and Hard Rock.
+- [Power Metal](https://typesofrock.biblioverse.org/genres/power-metal.html): 1984, Germany and USA. Subgenre of Heavy Metal.
+- [Crossover Thrash](https://typesofrock.biblioverse.org/genres/crossover-thrash.html): 1985, Los Angeles, New York, Houston and Raleigh. Crossover / fusion of Hardcore Punk and Thrash Metal.
+- [Emocore](https://typesofrock.biblioverse.org/genres/emocore.html): 1985, Washington, D.C.. Subgenre of Punk Rock.
+- [Grindcore](https://typesofrock.biblioverse.org/genres/grindcore.html): 1985, England. Subgenre of Punk Rock.
+- [Progressive Metal](https://typesofrock.biblioverse.org/genres/progressive-metal.html): 1985, USA. Subgenre of Heavy Metal.
+- [Post-Hardcore](https://typesofrock.biblioverse.org/genres/post-hardcore.html): 1985, Washington, D.C.. Subgenre of Punk Rock.
+- [Shoegaze / Dream Pop](https://typesofrock.biblioverse.org/genres/shoegaze.html): 1985, England and Scotland. Subgenre of Post-Punk.
+- [Ska Punk](https://typesofrock.biblioverse.org/genres/ska-punk.html): 1985, UK and California. Crossover / fusion of Punk Rock and Ska.
+- [Sludge Metal](https://typesofrock.biblioverse.org/genres/sludge-metal.html): 1985, New Orleans and Washington State. Crossover / fusion of Doom Metal and Hardcore Punk.
+- [Grunge](https://typesofrock.biblioverse.org/genres/grunge.html): 1986, Seattle, USA. Subgenre of Alternative Rock.
+- [Alternative Metal](https://typesofrock.biblioverse.org/genres/alternative-metal.html): 1986, USA. Crossover / fusion of Alternative Rock, Heavy Metal and Funk Rock.
+- [Rap Rock / Rap Metal](https://typesofrock.biblioverse.org/genres/rap-rock.html): 1986, New York and Los Angeles. Crossover / fusion of Funk Rock, Alternative Rock and Hip-hop.
+- [Madchester / Baggy](https://typesofrock.biblioverse.org/genres/madchester.html): 1987, Manchester. Crossover / fusion of Indie Rock, Neo-Psychedelia and Electronic music.
+- [Math Rock](https://typesofrock.biblioverse.org/genres/math-rock.html): 1988, Chicago and Louisville, USA. Subgenre of Punk Rock.
+- [Industrial Metal](https://typesofrock.biblioverse.org/genres/industrial-metal.html): 1988, Chicago and Berlin. Crossover / fusion of Industrial Rock, Thrash Metal and Electronic music.
+- [Slowcore](https://typesofrock.biblioverse.org/genres/slowcore.html): 1989, USA. Subgenre of Indie Rock.
+- [Folk Metal](https://typesofrock.biblioverse.org/genres/folk-metal.html): 1990, England and Scandinavia. Crossover / fusion of Black Metal, Power Metal, Folk and Nordic traditional music.
+- [Groove Metal](https://typesofrock.biblioverse.org/genres/groove-metal.html): 1990, Texas and Brazil. Subgenre of Heavy Metal.
+- [Gothic Metal](https://typesofrock.biblioverse.org/genres/gothic-metal.html): 1990, England. Crossover / fusion of Doom Metal and Gothic Rock.
+- [Metalcore](https://typesofrock.biblioverse.org/genres/metalcore.html): 1990, US Northeast. Crossover / fusion of Hardcore Punk, Thrash Metal and Post-Hardcore.
+- [Stoner Rock](https://typesofrock.biblioverse.org/genres/stoner-rock.html): 1990, Palm Desert, California. Subgenre of Heavy Metal.
+- [Melodic Death Metal](https://typesofrock.biblioverse.org/genres/melodic-death-metal.html): 1991, Gothenburg, Sweden. Subgenre of Heavy Metal.
+- [Manguebeat](https://typesofrock.biblioverse.org/genres/manguebeat.html): 1991, Recife, Brazil. Crossover / fusion of Brazilian Rock (BRock), Funk Rock, Maracatu and Hip-hop.
+- [Post-Rock](https://typesofrock.biblioverse.org/genres/post-rock.html): 1991, England, Chicago and Montreal. Subgenre of Post-Punk.
+- [Riot Grrrl](https://typesofrock.biblioverse.org/genres/riot-grrrl.html): 1991, Olympia and Washington, D.C.. Subgenre of Punk Rock.
+- [Screamo](https://typesofrock.biblioverse.org/genres/screamo.html): 1991, San Diego, USA. Subgenre of Punk Rock.
+- [Britpop](https://typesofrock.biblioverse.org/genres/britpop.html): 1992, London and Manchester. Subgenre of Indie Rock.
+- [Symphonic Metal](https://typesofrock.biblioverse.org/genres/symphonic-metal.html): 1992, Finland and the Netherlands. Crossover / fusion of Gothic Metal, Power Metal, Black Metal and Opera.
+- [Neue Deutsche Härte](https://typesofrock.biblioverse.org/genres/neue-deutsche-harte.html): 1994, Germany. Crossover / fusion of Industrial Metal, Alternative Metal and Electronic music.
+- [Nu Metal](https://typesofrock.biblioverse.org/genres/nu-metal.html): 1994, Bakersfield and Los Angeles. Crossover / fusion of Alternative Metal, Rap Rock / Rap Metal, Industrial Metal and Hip-hop.
+- [Post-Grunge](https://typesofrock.biblioverse.org/genres/post-grunge.html): 1994, USA and Canada. Subgenre of Alternative Rock.
+- [Post-Metal](https://typesofrock.biblioverse.org/genres/post-metal.html): 1996, California and Boston. Crossover / fusion of Sludge Metal and Post-Rock.
+- [Post-Punk Revival](https://typesofrock.biblioverse.org/genres/post-punk-revival.html): 2000, New York and England. Subgenre of Post-Punk.
+- [Deathcore](https://typesofrock.biblioverse.org/genres/deathcore.html): 2003, North America. Crossover / fusion of Death Metal and Metalcore.
+- [Djent](https://typesofrock.biblioverse.org/genres/djent.html): 2005, Sweden and internet forums. Subgenre of Heavy Metal.
+
+## Português
+
+- [A Árvore](https://typesofrock.biblioverse.org/pt/)
+- [Gêneros](https://typesofrock.biblioverse.org/pt/generos.html)
+- [Evolução](https://typesofrock.biblioverse.org/pt/evolucao.html)
+- [Laboratório](https://typesofrock.biblioverse.org/pt/laboratorio.html)
+- [Músicas](https://typesofrock.biblioverse.org/pt/musicas.html)
+- [Bandas](https://typesofrock.biblioverse.org/pt/bandas.html)
+- [Sobre](https://typesofrock.biblioverse.org/pt/sobre.html)
+
+### Gêneros
+
+- [Música Erudita](https://typesofrock.biblioverse.org/pt/generos/classical-music.html): 1600, Europa. Gênero de raiz, anterior ao rock.
+- [Blues](https://typesofrock.biblioverse.org/pt/generos/blues.html): 1900, Delta do Mississippi, EUA. Gênero de raiz, anterior ao rock.
+- [Gospel](https://typesofrock.biblioverse.org/pt/generos/gospel.html): 1920, Igrejas negras do sul dos EUA. Gênero de raiz, anterior ao rock.
+- [Country](https://typesofrock.biblioverse.org/pt/generos/country.html): 1922, Apalaches e sul dos EUA. Gênero de raiz, anterior ao rock.
+- [Folk](https://typesofrock.biblioverse.org/pt/generos/folk.html): 1930, EUA e Reino Unido. Gênero de raiz, anterior ao rock.
+- [Rhythm and Blues](https://typesofrock.biblioverse.org/pt/generos/rnb.html): 1945, Cidades dos EUA no pós-guerra. Gênero de raiz, anterior ao rock.
+- [Rock and Roll](https://typesofrock.biblioverse.org/pt/generos/rock-n-roll.html): 1951, Memphis e Sul dos EUA. Gênero.
+- [Rockabilly](https://typesofrock.biblioverse.org/pt/generos/rockabilly.html): 1954, Sun Records, Memphis. Crossover / fusão de Country e Rhythm and Blues.
+- [Surf Rock](https://typesofrock.biblioverse.org/pt/generos/surf.html): 1960, Sul da Califórnia. Subgênero de Rock and Roll.
+- [Beat / Invasão Britânica](https://typesofrock.biblioverse.org/pt/generos/beat.html): 1962, Liverpool e Londres. Subgênero de Rock and Roll.
+- [Garage Rock](https://typesofrock.biblioverse.org/pt/generos/garage-rock.html): 1963, Subúrbios dos EUA. Subgênero de Rock and Roll.
+- [Pop Rock](https://typesofrock.biblioverse.org/pt/generos/pop-rock.html): 1963, Reino Unido e EUA. Gênero.
+- [Blues Rock](https://typesofrock.biblioverse.org/pt/generos/blues-rock.html): 1964, Londres e Chicago. Crossover / fusão de Blues e Beat / Invasão Britânica.
+- [Baroque Pop](https://typesofrock.biblioverse.org/pt/generos/baroque-pop.html): 1965, Londres e Los Angeles. Crossover / fusão de Beat / Invasão Britânica, Folk Rock e Música Erudita.
+- [Folk Rock](https://typesofrock.biblioverse.org/pt/generos/folk-rock.html): 1965, Los Angeles e Nova York. Crossover / fusão de Folk e Beat / Invasão Britânica.
+- [Rock Anatólio](https://typesofrock.biblioverse.org/pt/generos/anatolian-rock.html): 1965, Turquia. Crossover / fusão de Rock Psicodélico, Rock and Roll, Surf Rock e Música folclórica turca.
+- [Rock Psicodélico](https://typesofrock.biblioverse.org/pt/generos/psychedelic-rock.html): 1965, São Francisco e Londres. Gênero.
+- [Art Rock](https://typesofrock.biblioverse.org/pt/generos/art-rock.html): 1967, Nova York e Londres. Subgênero de Rock Psicodélico.
+- [Hard Rock](https://typesofrock.biblioverse.org/pt/generos/hard-rock.html): 1967, Reino Unido e EUA. Gênero.
+- [Jazz Rock / Fusion](https://typesofrock.biblioverse.org/pt/generos/jazz-rock.html): 1967, Nova York e Londres. Crossover / fusão de Rock Psicodélico, Blues Rock e Jazz.
+- [Proto-Punk](https://typesofrock.biblioverse.org/pt/generos/proto-punk.html): 1967, Detroit e Nova York. Subgênero de Rock and Roll.
+- [Rock Clássico](https://typesofrock.biblioverse.org/pt/generos/classic-rock.html): 1967, Reino Unido e EUA. Gênero.
+- [Space Rock](https://typesofrock.biblioverse.org/pt/generos/space-rock.html): 1967, Londres. Subgênero de Rock Psicodélico.
+- [Tropicália](https://typesofrock.biblioverse.org/pt/generos/tropicalia.html): 1967, Bahia e São Paulo, Brasil. Crossover / fusão de Rock Psicodélico, Beat / Invasão Britânica e Samba e bossa nova.
+- [Country Rock](https://typesofrock.biblioverse.org/pt/generos/country-rock.html): 1968, Los Angeles. Crossover / fusão de Folk Rock e Country.
+- [Funk Rock](https://typesofrock.biblioverse.org/pt/generos/funk-rock.html): 1968, EUA. Crossover / fusão de Rock Psicodélico, Rhythm and Blues e Funk.
+- [Krautrock](https://typesofrock.biblioverse.org/pt/generos/krautrock.html): 1968, Alemanha Ocidental. Subgênero de Rock Psicodélico.
+- [Rock Progressivo](https://typesofrock.biblioverse.org/pt/generos/progressive-rock.html): 1968, Reino Unido. Gênero.
+- [Heavy Metal](https://typesofrock.biblioverse.org/pt/generos/heavy-metal.html): 1969, Birmingham, Inglaterra. Gênero.
+- [Rock Latino](https://typesofrock.biblioverse.org/pt/generos/latin-rock.html): 1969, São Francisco e América Latina. Crossover / fusão de Blues Rock, Rock Psicodélico e Ritmos afro-latinos.
+- [Southern Rock](https://typesofrock.biblioverse.org/pt/generos/southern-rock.html): 1969, Sul dos EUA. Subgênero de Blues.
+- [Soft Rock](https://typesofrock.biblioverse.org/pt/generos/soft-rock.html): 1970, Sul da Califórnia. Subgênero de Folk.
+- [Glam Rock](https://typesofrock.biblioverse.org/pt/generos/glam-rock.html): 1971, Londres. Subgênero de Hard Rock.
+- [Pub Rock](https://typesofrock.biblioverse.org/pt/generos/pub-rock.html): 1971, Londres. Subgênero de Rock and Roll.
+- [Power Pop](https://typesofrock.biblioverse.org/pt/generos/power-pop.html): 1972, EUA e Reino Unido. Subgênero de Rock and Roll.
+- [Punk Rock](https://typesofrock.biblioverse.org/pt/generos/punk-rock.html): 1974, Nova York e Londres. Gênero.
+- [Arena Rock / AOR](https://typesofrock.biblioverse.org/pt/generos/arena-rock.html): 1975, EUA. Subgênero de Rock Clássico.
+- [Heartland Rock](https://typesofrock.biblioverse.org/pt/generos/heartland-rock.html): 1975, Meio-Oeste dos EUA. Subgênero de Rock Clássico.
+- [New Wave](https://typesofrock.biblioverse.org/pt/generos/new-wave.html): 1977, Nova York e Reino Unido. Gênero.
+- [New Wave of British Heavy Metal](https://typesofrock.biblioverse.org/pt/generos/nwobhm.html): 1977, Norte e centro da Inglaterra. Subgênero de Heavy Metal.
+- [Oi! / Street Punk](https://typesofrock.biblioverse.org/pt/generos/street-punk.html): 1977, Leste de Londres. Subgênero de Punk Rock.
+- [Post-Punk](https://typesofrock.biblioverse.org/pt/generos/post-punk.html): 1977, Manchester, Londres e Nova York. Gênero.
+- [Rock Industrial](https://typesofrock.biblioverse.org/pt/generos/industrial.html): 1977, Hull e Londres, Inglaterra. Subgênero de Post-Punk.
+- [Doom Metal](https://typesofrock.biblioverse.org/pt/generos/doom-metal.html): 1978, Inglaterra e Maryland, EUA. Subgênero de Heavy Metal.
+- [No Wave](https://typesofrock.biblioverse.org/pt/generos/no-wave.html): 1978, Nova York. Subgênero de Punk Rock.
+- [Pop-Punk](https://typesofrock.biblioverse.org/pt/generos/pop-punk.html): 1978, Inglaterra e Califórnia. Subgênero de Punk Rock.
+- [Psychobilly](https://typesofrock.biblioverse.org/pt/generos/psychobilly.html): 1978, Nova York e Londres. Crossover / fusão de Punk Rock e Rockabilly.
+- [Synth-Pop](https://typesofrock.biblioverse.org/pt/generos/synth-pop.html): 1978, Reino Unido, Alemanha e Japão. Crossover / fusão de New Wave, Krautrock e Música eletrônica.
+- [Dance-Punk](https://typesofrock.biblioverse.org/pt/generos/dance-punk.html): 1979, Nova York e Leeds. Crossover / fusão de Post-Punk, New Wave, No Wave e Funk.
+- [Hardcore Punk](https://typesofrock.biblioverse.org/pt/generos/hardcore.html): 1979, Califórnia e Washington, D.C.. Subgênero de Punk Rock.
+- [Neopsicodelia](https://typesofrock.biblioverse.org/pt/generos/neo-psychedelia.html): 1979, Liverpool e Los Angeles. Subgênero de Rock Psicodélico.
+- [Rock Gótico](https://typesofrock.biblioverse.org/pt/generos/gothic-rock.html): 1979, Northampton e Leeds, Inglaterra. Subgênero de Post-Punk.
+- [Speed Metal](https://typesofrock.biblioverse.org/pt/generos/speed-metal.html): 1979, Inglaterra e Alemanha. Subgênero de Heavy Metal.
+- [Jangle Pop](https://typesofrock.biblioverse.org/pt/generos/jangle-pop.html): 1980, Geórgia, EUA, e Escócia. Subgênero de Rock and Roll.
+- [Glam Metal](https://typesofrock.biblioverse.org/pt/generos/glam-metal.html): 1981, Sunset Strip, Los Angeles. Subgênero de Hard Rock.
+- [Noise Rock](https://typesofrock.biblioverse.org/pt/generos/noise-rock.html): 1981, Nova York e Chicago. Subgênero de Post-Punk.
+- [Rock Alternativo](https://typesofrock.biblioverse.org/pt/generos/alternative-rock.html): 1981, Rádios universitárias dos EUA. Gênero.
+- [Skate Punk](https://typesofrock.biblioverse.org/pt/generos/skate-punk.html): 1981, Sul da Califórnia. Subgênero de Punk Rock.
+- [Thrash Metal](https://typesofrock.biblioverse.org/pt/generos/thrash-metal.html): 1981, Califórnia e Nova York. Subgênero de Heavy Metal.
+- [Black Metal](https://typesofrock.biblioverse.org/pt/generos/black-metal.html): 1982, Inglaterra, Suécia e Noruega. Subgênero de Heavy Metal.
+- [Folk Punk / Celtic Punk](https://typesofrock.biblioverse.org/pt/generos/folk-punk.html): 1982, Londres. Crossover / fusão de Punk Rock e Folk.
+- [Rock Brasileiro (BRock)](https://typesofrock.biblioverse.org/pt/generos/brazilian-rock.html): 1982, Brasília, Rio e São Paulo. Subgênero de Post-Punk.
+- [Visual Kei / J-Rock](https://typesofrock.biblioverse.org/pt/generos/visual-kei.html): 1982, Tóquio. Subgênero de Hard Rock.
+- [Indie Rock](https://typesofrock.biblioverse.org/pt/generos/indie-rock.html): 1983, Reino Unido e EUA. Gênero.
+- [Crust Punk](https://typesofrock.biblioverse.org/pt/generos/crust-punk.html): 1984, Inglaterra. Crossover / fusão de Hardcore Punk e Heavy Metal.
+- [Death Metal](https://typesofrock.biblioverse.org/pt/generos/death-metal.html): 1984, Flórida e Suécia. Subgênero de Heavy Metal.
+- [Funk Metal](https://typesofrock.biblioverse.org/pt/generos/funk-metal.html): 1984, Califórnia. Crossover / fusão de Funk Rock, Heavy Metal, Punk Rock e Hip-hop.
+- [Metal Neoclássico](https://typesofrock.biblioverse.org/pt/generos/neoclassical-metal.html): 1984, Europa e América do Norte. Crossover / fusão de Heavy Metal, Música Erudita e Hard Rock.
+- [Power Metal](https://typesofrock.biblioverse.org/pt/generos/power-metal.html): 1984, Alemanha e EUA. Subgênero de Heavy Metal.
+- [Crossover Thrash](https://typesofrock.biblioverse.org/pt/generos/crossover-thrash.html): 1985, Los Angeles, Nova York, Houston e Raleigh. Crossover / fusão de Hardcore Punk e Thrash Metal.
+- [Emocore](https://typesofrock.biblioverse.org/pt/generos/emocore.html): 1985, Washington, D.C.. Subgênero de Punk Rock.
+- [Grindcore](https://typesofrock.biblioverse.org/pt/generos/grindcore.html): 1985, Inglaterra. Subgênero de Punk Rock.
+- [Metal Progressivo](https://typesofrock.biblioverse.org/pt/generos/progressive-metal.html): 1985, EUA. Subgênero de Heavy Metal.
+- [Post-Hardcore](https://typesofrock.biblioverse.org/pt/generos/post-hardcore.html): 1985, Washington, D.C.. Subgênero de Punk Rock.
+- [Shoegaze / Dream Pop](https://typesofrock.biblioverse.org/pt/generos/shoegaze.html): 1985, Inglaterra e Escócia. Subgênero de Post-Punk.
+- [Ska Punk](https://typesofrock.biblioverse.org/pt/generos/ska-punk.html): 1985, Reino Unido e Califórnia. Crossover / fusão de Punk Rock e Ska.
+- [Sludge Metal](https://typesofrock.biblioverse.org/pt/generos/sludge-metal.html): 1985, Nova Orleans e Washington. Crossover / fusão de Doom Metal e Hardcore Punk.
+- [Grunge](https://typesofrock.biblioverse.org/pt/generos/grunge.html): 1986, Seattle, EUA. Subgênero de Rock Alternativo.
+- [Metal Alternativo](https://typesofrock.biblioverse.org/pt/generos/alternative-metal.html): 1986, EUA. Crossover / fusão de Rock Alternativo, Heavy Metal e Funk Rock.
+- [Rap Rock / Rap Metal](https://typesofrock.biblioverse.org/pt/generos/rap-rock.html): 1986, Nova York e Los Angeles. Crossover / fusão de Funk Rock, Rock Alternativo e Hip-hop.
+- [Madchester / Baggy](https://typesofrock.biblioverse.org/pt/generos/madchester.html): 1987, Manchester. Crossover / fusão de Indie Rock, Neopsicodelia e Música eletrônica.
+- [Math Rock](https://typesofrock.biblioverse.org/pt/generos/math-rock.html): 1988, Chicago e Louisville, EUA. Subgênero de Punk Rock.
+- [Metal Industrial](https://typesofrock.biblioverse.org/pt/generos/industrial-metal.html): 1988, Chicago e Berlim. Crossover / fusão de Rock Industrial, Thrash Metal e Música eletrônica.
+- [Slowcore](https://typesofrock.biblioverse.org/pt/generos/slowcore.html): 1989, EUA. Subgênero de Indie Rock.
+- [Folk Metal](https://typesofrock.biblioverse.org/pt/generos/folk-metal.html): 1990, Inglaterra e Escandinávia. Crossover / fusão de Black Metal, Power Metal, Folk e Música tradicional nórdica.
+- [Groove Metal](https://typesofrock.biblioverse.org/pt/generos/groove-metal.html): 1990, Texas e Brasil. Subgênero de Heavy Metal.
+- [Metal Gótico](https://typesofrock.biblioverse.org/pt/generos/gothic-metal.html): 1990, Inglaterra. Crossover / fusão de Doom Metal e Rock Gótico.
+- [Metalcore](https://typesofrock.biblioverse.org/pt/generos/metalcore.html): 1990, Nordeste dos EUA. Crossover / fusão de Hardcore Punk, Thrash Metal e Post-Hardcore.
+- [Stoner Rock](https://typesofrock.biblioverse.org/pt/generos/stoner-rock.html): 1990, Deserto de Palm Desert, Califórnia. Subgênero de Heavy Metal.
+- [Death Metal Melódico](https://typesofrock.biblioverse.org/pt/generos/melodic-death-metal.html): 1991, Gotemburgo, Suécia. Subgênero de Heavy Metal.
+- [Manguebeat](https://typesofrock.biblioverse.org/pt/generos/manguebeat.html): 1991, Recife, Brasil. Crossover / fusão de Rock Brasileiro (BRock), Funk Rock, Maracatu e Hip-hop.
+- [Post-Rock](https://typesofrock.biblioverse.org/pt/generos/post-rock.html): 1991, Inglaterra, Chicago e Montreal. Subgênero de Post-Punk.
+- [Riot Grrrl](https://typesofrock.biblioverse.org/pt/generos/riot-grrrl.html): 1991, Olympia e Washington, D.C.. Subgênero de Punk Rock.
+- [Screamo](https://typesofrock.biblioverse.org/pt/generos/screamo.html): 1991, San Diego, EUA. Subgênero de Punk Rock.
+- [Britpop](https://typesofrock.biblioverse.org/pt/generos/britpop.html): 1992, Londres e Manchester. Subgênero de Indie Rock.
+- [Metal Sinfônico](https://typesofrock.biblioverse.org/pt/generos/symphonic-metal.html): 1992, Finlândia e Holanda. Crossover / fusão de Metal Gótico, Power Metal, Black Metal e Ópera.
+- [Neue Deutsche Härte](https://typesofrock.biblioverse.org/pt/generos/neue-deutsche-harte.html): 1994, Alemanha. Crossover / fusão de Metal Industrial, Metal Alternativo e Música eletrônica.
+- [Nu Metal](https://typesofrock.biblioverse.org/pt/generos/nu-metal.html): 1994, Bakersfield e Los Angeles. Crossover / fusão de Metal Alternativo, Rap Rock / Rap Metal, Metal Industrial e Hip-hop.
+- [Post-Grunge](https://typesofrock.biblioverse.org/pt/generos/post-grunge.html): 1994, EUA e Canadá. Subgênero de Rock Alternativo.
+- [Post-Metal](https://typesofrock.biblioverse.org/pt/generos/post-metal.html): 1996, Califórnia e Boston. Crossover / fusão de Sludge Metal e Post-Rock.
+- [Post-Punk Revival](https://typesofrock.biblioverse.org/pt/generos/post-punk-revival.html): 2000, Nova York e Inglaterra. Subgênero de Post-Punk.
+- [Deathcore](https://typesofrock.biblioverse.org/pt/generos/deathcore.html): 2003, América do Norte. Crossover / fusão de Death Metal e Metalcore.
+- [Djent](https://typesofrock.biblioverse.org/pt/generos/djent.html): 2005, Suécia e fóruns da internet. Subgênero de Heavy Metal.
